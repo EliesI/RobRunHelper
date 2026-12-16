@@ -1,0 +1,866 @@
+{
+ "retrievedAt": "2026-12-02",
+ "source": "https://metaforge.app/rob-run/database",
+ "items": {
+  "affordable-dashcam": [
+   "Open Affordable Dashcam locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "air-p-laptop": [
+   "Open AIR-P Laptop locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "airheads-headphones": [
+   "Open AIRHEADS Headphones locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "May appear in",
+   "Electronics Store · Sunny Beach",
+   "Sunny Beach",
+   "Electronics Store · Downtown",
+   "Downtown",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "alcohol": [
+   "Open Alcohol locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "Loot spots",
+   "ALCOHOL BOTTLES",
+   "4.5",
+   "Also: Alcohol Cabinet, Alcohol Rack",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "39",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Convenience Store · Sunny Beach",
+   "Sunny Beach · ×6",
+   "Convenience Store · Downtown · North",
+   "Downtown · ×6",
+   "Ocean Breeze Café",
+   "Sunny Beach · ×5",
+   "Gas Station",
+   "Downtown · ×5",
+   "Convenience Store · Downtown · Center",
+   "Downtown · ×5",
+   "Grand Hotel",
+   "Sunny Beach · ×4",
+   "Strip Club",
+   "Sunny Beach · ×3",
+   "Rusty Burgers Café",
+   "Downtown · ×3",
+   "Seasons Hotel",
+   "Sunny Beach · ×1",
+   "Reef Hotel",
+   "Sunny Beach · ×1",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners."
+  ],
+  "alon-gia-necklace": [
+   "Open ALON GIA Necklace locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "alon-gia-ring": [
+   "Open ALON GIA Ring locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "amina-earrings": [
+   "Open AMINA Earrings locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "May appear in",
+   "Grand Hotel",
+   "Sunny Beach",
+   "Jewelry Store: West",
+   "Sunny Beach",
+   "Jewelry Store: East",
+   "Downtown"
+  ],
+  "ballistic-chronograph": [
+   "Open Ballistic Chronograph locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "basic-gunpowder-kit": [
+   "Open Basic Gunpowder Kit locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Arms Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "beat-head-headphones": [
+   "Open Beat Head Headphones locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay."
+  ],
+  "binoculars": [
+   "Open Binoculars locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "May appear in",
+   "Equipment Store: West",
+   "Sunny Beach",
+   "Equipment Store: East",
+   "Downtown",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "black-pirate-bottle": [
+   "Open Black Pirate Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "May appear in",
+   "Convenience Store · Sunny Beach",
+   "Sunny Beach",
+   "Ocean Breeze Café",
+   "Sunny Beach",
+   "Convenience Store · Downtown · North",
+   "Downtown",
+   "Gas Station",
+   "Downtown",
+   "Convenience Store · Downtown · Center",
+   "Downtown",
+   "Rusty Burgers Café",
+   "Downtown",
+   "Buy from",
+   "Liquor Dealer",
+   "price ×3 · Citizens only",
+   "Comics and Liquor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "burex-condoms": [
+   "Open the interactive map of Looty Bay",
+   "Buy from",
+   "Comics and Liquor Dealer",
+   "price ×3 · Citizens only",
+   "Medical Supplies Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "camping-stove": [
+   "Open Camping Stove locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "car-headlight": [
+   "Open Car Headlight locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "Buy from",
+   "Car Parts Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "car-parts": [
+   "Open Car Parts locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "Loot spots",
+   "SPARE PARTS RACK",
+   "4.5",
+   "Also: Spare Parts",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "19",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Gas Station",
+   "Downtown · ×10",
+   "Aristocrat's Mansion",
+   "Loraine Hills · ×3",
+   "Cottage No. 3",
+   "Loraine Hills · ×2",
+   "Luxury Cottage",
+   "Loraine Hills · ×2",
+   "Cottage No. 4",
+   "Loraine Hills · ×2",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners."
+  ],
+  "car-perfume": [
+   "Open Car Perfume locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "carabiner-set": [
+   "Open Carabiner Set locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Loot spots",
+   "MUNITION",
+   "4.5",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "14",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Equipment Store: West",
+   "Sunny Beach · ×7",
+   "Equipment Store: East",
+   "Downtown · ×7"
+  ],
+  "cheap-car-stereo": [
+   "Open Cheap Car Stereo locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "May appear in",
+   "Gas Station",
+   "Downtown"
+  ],
+  "chipardi-necklace": [
+   "Open CHIPARDI Necklace locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "collectible-multitool": [
+   "Open Collectible Multitool locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "May appear in",
+   "Equipment Store: West",
+   "Sunny Beach",
+   "Equipment Store: East",
+   "Downtown"
+  ],
+  "collectitoy-3-figure": [
+   "Open CollectiToy #3 Figure locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "collectitoy-x-ta": [
+   "Open CollectiToy x TA locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "cosmetic-ampule": [
+   "Open Cosmetic Ampule locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay.",
+   "May appear in",
+   "Pharmacy · Sunny Beach",
+   "Sunny Beach",
+   "Pharmacy · Downtown",
+   "Downtown"
+  ],
+  "costume-jewelry": [
+   "Open Costume Jewelry locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Loot spots",
+   "JEWELRY",
+   "4.5",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "38",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Grand Hotel",
+   "Sunny Beach · ×22",
+   "Jewelry Store: West",
+   "Sunny Beach · ×8",
+   "Jewelry Store: East",
+   "Downtown · ×8",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners.",
+   "English",
+   "Deutsch",
+   "English",
+   "Español",
+   "Français",
+   "Italiano",
+   "Nederlands",
+   "Polski",
+   "Português",
+   "Limba română",
+   "You control your privacy",
+   "We and up to 1244 vendors process, store and/or access personal data from you and your device. This data can include your type of browser, settings, cookies, unique identifiers, IP address, and geo location. Your consent can be updated or withdrawn at any time by clicking the link in our privacy policy or footer.",
+   "We're requesting consent to offer: Personalised advertising and content, advertising and content measurement, audience research and services development",
+   "Advertising and content can be personalised based on your profile. Your activity on this service can be used to build or improve a profile about you for personalised advertising and content. Advertising and content performance can be measured. Reports can be generated based on your activity and those of others. Your activity on this service can help develop and improve products and services.",
+   "Advanced Settings",
+   "Accept",
+   "Your consents are specific to this site & device."
+  ],
+  "cyber-collectible-knife": [
+   "Open Cyber Collectible Knife locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "d-max-smartphone": [
+   "Open D-MAX Smartphone locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "dashcam": [
+   "Open Dashcam locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "deity-statue": [
+   "Open Deity Statue locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay.",
+   "May appear in",
+   "Art Gallery",
+   "Parkside"
+  ],
+  "dental-loupes": [
+   "Open Dental Loupes locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay."
+  ],
+  "diamond-breeze-bottle": [
+   "Open Diamond Breeze Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "May appear in",
+   "Convenience Store · Sunny Beach",
+   "Sunny Beach",
+   "Ocean Breeze Café",
+   "Sunny Beach",
+   "Convenience Store · Downtown · North",
+   "Downtown",
+   "Convenience Store · Downtown · Center",
+   "Downtown",
+   "Rusty Burgers Café",
+   "Downtown"
+  ],
+  "digital-soul-comic-book": [
+   "Open DIGITAL SOUL Comic Book locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay.",
+   "May appear in",
+   "Aristocrat's Mansion",
+   "Loraine Hills",
+   "Luxury Cottage",
+   "Loraine Hills",
+   "Cottage No. 5",
+   "Loraine Hills",
+   "Cottage No. 4",
+   "Loraine Hills"
+  ],
+  "drone-controller": [
+   "Open Drone Controller locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "May appear in",
+   "Gun Shop: West",
+   "Sunny Beach",
+   "Gun Shop: East",
+   "Downtown"
+  ],
+  "ds-max-headphones": [
+   "Open DS MAX Headphones locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay."
+  ],
+  "duchee-perfume": [
+   "Open the interactive map of Looty Bay"
+  ],
+  "dw-04": [
+   "Open DW-04 locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "Buy from",
+   "Car Parts Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "eason-mckinley-card": [
+   "Open Eason McKinley Card locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "eclipse-bottle": [
+   "Open Eclipse Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay."
+  ],
+  "electronics": [
+   "Open Electronics locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Loot spots",
+   "ELECTRONICS DISPLAY",
+   "4.5",
+   "Also: Electronics Table",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "8",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Electronics Store · Sunny Beach",
+   "Sunny Beach · ×4",
+   "Electronics Store · Downtown",
+   "Downtown · ×4",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners."
+  ],
+  "field-ration": [
+   "Open Field Ration locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "fine-wine-bottle": [
+   "Open Fine Wine Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "Buy from",
+   "Liquor Dealer",
+   "price ×3 · Citizens only",
+   "Comics and Liquor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "g-flow-smartphone": [
+   "Open G-FLOW Smartphone locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "glucometer": [
+   "Open Glucometer locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay."
+  ],
+  "gun-cleaning-kit": [
+   "Open Gun Cleaning Kit locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Arms Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "gun-grease": [
+   "Open Gun Grease locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Arms Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "gyroscope": [
+   "Open Gyroscope locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "hanging-dice": [
+   "Open Hanging Dice locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "happy-forester-bottle": [
+   "Open Happy Forester Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay."
+  ],
+  "high-precision-stove": [
+   "Open High-precision Stove locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "hubrid-laptop": [
+   "Open HUBRID Laptop locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "imperial-collectible-knife": [
+   "Open Imperial Collectible Knife locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay.",
+   "Buy from",
+   "Arms Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "jokers-choice-deck": [
+   "Open Joker's Choice Deck locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "key-ten-do-console": [
+   "Open Key-Ten-Do Console locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "krystal-authority-bottle": [
+   "Open Krystal Authority Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay."
+  ],
+  "lacrocas-perfume": [
+   "Open the interactive map of Looty Bay"
+  ],
+  "laser-rangefinder": [
+   "Open Laser Rangefinder locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "maffi-earrings": [
+   "Open MAFFI Earrings locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "maffi-ring": [
+   "Open MAFFI Ring locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "May appear in",
+   "Jewelry Store: West",
+   "Sunny Beach",
+   "Jewelry Store: East",
+   "Downtown"
+  ],
+  "mask-comic-book": [
+   "Open MASK Comic Book locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "medications": [
+   "Open Medications locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay.",
+   "Loot spots",
+   "MEDICINE CABINET",
+   "4.5",
+   "Also: Medications Rack",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "16",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Pharmacy · Sunny Beach",
+   "Sunny Beach · ×8",
+   "Pharmacy · Downtown",
+   "Downtown · ×8",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners.",
+   "English",
+   "Deutsch",
+   "English",
+   "Español",
+   "Français",
+   "Italiano",
+   "Nederlands",
+   "Polski",
+   "Português",
+   "Limba română",
+   "You control your privacy",
+   "We and up to 1244 vendors process, store and/or access personal data from you and your device. This data can include your type of browser, settings, cookies, unique identifiers, IP address, and geo location. Your consent can be updated or withdrawn at any time by clicking the link in our privacy policy or footer.",
+   "We're requesting consent to offer: Personalised advertising and content, advertising and content measurement, audience research and services development",
+   "Advertising and content can be personalised based on your profile. Your activity on this service can be used to build or improve a profile about you for personalised advertising and content. Advertising and content performance can be measured. Reports can be generated based on your activity and those of others. Your activity on this service can help develop and improve products and services.",
+   "Advanced Settings",
+   "Accept",
+   "Your consents are specific to this site & device."
+  ],
+  "modern-compass": [
+   "Open Modern Compass locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "modern-tactical-binoculars": [
+   "Open Modern Tactical Binoculars locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "ms-mic-headphones": [
+   "Open MS MIC Headphones locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "Buy from",
+   "Electronics Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "mystic-card-chronicles-deck": [
+   "Open Mystic Card Chronicles Deck locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay.",
+   "May appear in",
+   "Strip Club",
+   "Sunny Beach"
+  ],
+  "nightfall-collectible-knife": [
+   "Open Nightfall Collectible Knife locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay."
+  ],
+  "old-huba-cigars": [
+   "Open Old Huba Cigars locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay."
+  ],
+  "old-pocket-bottle": [
+   "Open Old Pocket Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay."
+  ],
+  "omega-bottle": [
+   "Open Omega Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "Buy from",
+   "Liquor Dealer",
+   "price ×3 · Citizens only",
+   "Comics and Liquor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "opaline-magazine": [
+   "Open OPALINE Magazine locations on the interactive map",
+   "Turns up in loot spots marked Art & antiques, 110 in Looty Bay.",
+   "May appear in",
+   "Aristocrat's Mansion",
+   "Loraine Hills",
+   "Luxury Cottage",
+   "Loraine Hills",
+   "Cottage No. 5",
+   "Loraine Hills",
+   "Cottage No. 4",
+   "Loraine Hills"
+  ],
+  "ophthalmoscope": [
+   "Open Ophthalmoscope locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay."
+  ],
+  "pd-station-laptop": [
+   "Open PD STATION Laptop locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay.",
+   "May appear in",
+   "Electronics Store · Sunny Beach",
+   "Sunny Beach",
+   "Electronics Store · Downtown",
+   "Downtown"
+  ],
+  "pegiuet-watch": [
+   "Open PEGIUET Watch locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "penarai-necklace": [
+   "Open PENARAI Necklace locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "May appear in",
+   "Grand Hotel",
+   "Sunny Beach"
+  ],
+  "penarai-watch": [
+   "Open PENARAI Watch locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay."
+  ],
+  "pit-bull-bobblehead": [
+   "Open Pit Bull Bobblehead locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "playgirl-condoms": [
+   "Open the interactive map of Looty Bay"
+  ],
+  "polex-watch": [
+   "Open POLEX Watch locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "May appear in",
+   "Grand Hotel",
+   "Sunny Beach"
+  ],
+  "premium-car-compressor": [
+   "Open Premium Car Compressor locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "May appear in",
+   "Gas Station",
+   "Downtown"
+  ],
+  "premium-dashcam": [
+   "Open Premium Dashcam locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "premium-multitool": [
+   "Open Premium Multitool locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "pride-ring": [
+   "Open PRIDE Ring locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "May appear in",
+   "Grand Hotel",
+   "Sunny Beach"
+  ],
+  "professional-gun-cleaning-kit": [
+   "Open Professional Gun Cleaning Kit locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "May appear in",
+   "Gun Shop: West",
+   "Sunny Beach",
+   "Gun Shop: East",
+   "Downtown"
+  ],
+  "professional-gun-grease": [
+   "Open Professional Gun Grease locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "racer-keychain": [
+   "Open Racer Keychain locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "redolive-lighter": [
+   "Open RedOlive Lighter locations on the interactive map",
+   "May appear in",
+   "Seasons Hotel",
+   "Sunny Beach",
+   "Reef Hotel",
+   "Sunny Beach"
+  ],
+  "refier-necklace": [
+   "Open REFIER Necklace locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay."
+  ],
+  "refined-gunpowder-kit": [
+   "Open Refined Gunpowder Kit locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "reinforced-carabiner": [
+   "Open Reinforced Carabiner locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "royal-motors-emblem": [
+   "Open Royal Motors Emblem locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "severka-bottle": [
+   "Open Severka Bottle locations on the interactive map",
+   "Turns up in loot spots marked Alcohol & cigars, 78 in Looty Bay.",
+   "Buy from",
+   "Liquor Dealer",
+   "price ×3 · Citizens only",
+   "Comics and Liquor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "skydragon-lighter": [
+   "Open the interactive map of Looty Bay"
+  ],
+  "snap-snap-lighter": [
+   "Open the interactive map of Looty Bay",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "spark-plugs": [
+   "Open Spark Plugs locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay."
+  ],
+  "standard-gunpowder-kit": [
+   "Open Standard Gunpowder Kit locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "steel-carabiner": [
+   "Open Steel Carabiner locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Buy from",
+   "Armor Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "steering-wheel": [
+   "Open Steering Wheel locations on the interactive map",
+   "Turns up in loot spots marked Car parts, 19 in Looty Bay.",
+   "May appear in",
+   "Gas Station",
+   "Downtown"
+  ],
+  "sugi-earrings": [
+   "Open SUGI Earrings locations on the interactive map",
+   "Turns up in loot spots marked Jewellery displays, 71 in Looty Bay.",
+   "Buy from",
+   "Jewelry Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "synthetic-gun-grease": [
+   "Open Synthetic Gun Grease locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "tactical-carabiner": [
+   "Open Tactical Carabiner locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay."
+  ],
+  "thermometer": [
+   "Open Thermometer locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay.",
+   "Buy from",
+   "Medical Supplies Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "tuver-phone": [
+   "Open Tuver Phone locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay."
+  ],
+  "vial-with-illegal-drug": [
+   "Open Vial With Illegal Drug locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay."
+  ],
+  "vial-with-liquid": [
+   "Open Vial With Liquid locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay."
+  ],
+  "vial-with-supplements": [
+   "Open Vial With Supplements locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay.",
+   "Buy from",
+   "Medical Supplies Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "vial-with-vaccine": [
+   "Open Vial With Vaccine locations on the interactive map",
+   "Turns up in loot spots marked Medicine, 25 in Looty Bay.",
+   "Buy from",
+   "Medical Supplies Dealer",
+   "price ×3 · Citizens only"
+  ],
+  "weapon-parts": [
+   "Open Weapon Parts locations on the interactive map",
+   "Turns up in loot spots marked Gear, 22 in Looty Bay.",
+   "Loot spots",
+   "MUNITION",
+   "4.5",
+   "Also: Munition Rack",
+   "3 × 1-2",
+   "3 - 6",
+   "100%",
+   "13",
+   "Orange is the average a full spot gives. Each grab takes 0.75 s.",
+   "All loot spots and odds",
+   "Found in",
+   "Gun Shop: West",
+   "Sunny Beach · ×5",
+   "Gun Shop: East",
+   "Downtown · ×5",
+   "Police Station",
+   "Parkside · ×3",
+   "Privacy Policy",
+   "Terms of Service",
+   "About / Contact",
+   "© 2026 MetaForge - Guides, Databases and Tools for your favorite games: MMOs, ARPGs, Survival Games and more! All intellectual property and assets related to these games themselves are reserved by their respective owners.",
+   "English",
+   "Deutsch",
+   "English",
+   "Español",
+   "Français",
+   "Italiano",
+   "Nederlands",
+   "Polski",
+   "Português",
+   "Limba română",
+   "You control your privacy",
+   "We and up to 1244 vendors process, store and/or access personal data from you and your device. This data can include your type of browser, settings, cookies, unique identifiers, IP address, and geo location. Your consent can be updated or withdrawn at any time by clicking the link in our privacy policy or footer.",
+   "We're requesting consent to offer: Personalised advertising and content, advertising and content measurement, audience research and services development",
+   "Advertising and content can be personalised based on your profile. Your activity on this service can be used to build or improve a profile about you for personalised advertising and content. Advertising and content performance can be measured. Reports can be generated based on your activity and those of others. Your activity on this service can help develop and improve products and services.",
+   "Advanced Settings",
+   "Accept",
+   "Your consents are specific to this site & device."
+  ],
+  "zipit-condoms": [
+   "Open Zipit Condoms locations on the interactive map",
+   "May appear in",
+   "Pharmacy · Sunny Beach",
+   "Sunny Beach",
+   "Pharmacy · Downtown",
+   "Downtown"
+  ],
+  "ztx-console": [
+   "Open ZTX Console locations on the interactive map",
+   "Turns up in loot spots marked Electronics, 57 in Looty Bay."
+  ]
+ }
+}

@@ -1,0 +1,4816 @@
+{
+ "retrievedAt": "2026-11-30",
+ "source": "https://metaforge.app/rob-run/database/all",
+ "items": [
+  {
+   "id": "aces-dominion-deck",
+   "name": "Ace's Dominion Deck",
+   "rarity": "Uncommon",
+   "icon": "icons/poker_cards_3.webp",
+   "iconSize": [
+    124,
+    118
+   ]
+  },
+  {
+   "id": "action-camera-1",
+   "name": "Action Camera",
+   "rarity": "Uncommon",
+   "icon": "icons/action_camera_1_cumulative.webp",
+   "iconSize": [
+    212,
+    124
+   ]
+  },
+  {
+   "id": "action-camera-1-full",
+   "name": "Action Camera",
+   "rarity": "Uncommon",
+   "icon": "icons/action_camera_1_full.webp",
+   "iconSize": [
+    212,
+    124
+   ]
+  },
+  {
+   "id": "action-camera-2",
+   "name": "Action Camera",
+   "rarity": "Epic",
+   "icon": "icons/action_camera_2_cumulative.webp",
+   "iconSize": [
+    214,
+    124
+   ]
+  },
+  {
+   "id": "action-camera-2-full",
+   "name": "Action Camera",
+   "rarity": "Epic",
+   "icon": "icons/action_camera_2_full.webp",
+   "iconSize": [
+    214,
+    124
+   ]
+  },
+  {
+   "id": "action-camera-3",
+   "name": "Action Camera",
+   "rarity": "Legendary",
+   "icon": "icons/action_camera_3_cumulative.webp",
+   "iconSize": [
+    214,
+    124
+   ]
+  },
+  {
+   "id": "action-camera-3-full",
+   "name": "Action Camera",
+   "rarity": "Legendary",
+   "icon": "icons/action_camera_3_full.webp",
+   "iconSize": [
+    214,
+    124
+   ]
+  },
+  {
+   "id": "additional-collection",
+   "name": "Additional Collection",
+   "rarity": "Uncommon",
+   "icon": "icons/collection_upgrade_1.webp",
+   "iconSize": [
+    200,
+    124
+   ]
+  },
+  {
+   "id": "aeron-collectible-knife",
+   "name": "Aeron Collectible Knife",
+   "rarity": "Uncommon",
+   "icon": "icons/blade_2.webp",
+   "iconSize": [
+    200,
+    107
+   ]
+  },
+  {
+   "id": "afak",
+   "name": "AFAK",
+   "rarity": "Uncommon",
+   "icon": "icons/afak_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "affordable-dashcam",
+   "name": "Affordable Dashcam",
+   "rarity": "Uncommon",
+   "icon": "icons/car_device_1.webp",
+   "iconSize": [
+    97,
+    124
+   ]
+  },
+  {
+   "id": "air-freshener",
+   "name": "Air Freshener",
+   "rarity": "Uncommon",
+   "icon": "icons/car_trinket_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "air-p-laptop",
+   "name": "AIR-P Laptop",
+   "rarity": "Uncommon",
+   "icon": "icons/laptop_1.webp",
+   "iconSize": [
+    232,
+    110
+   ]
+  },
+  {
+   "id": "airheads-headphones",
+   "name": "AIRHEADS Headphones",
+   "rarity": "Uncommon",
+   "icon": "icons/headphones_1.webp",
+   "iconSize": [
+    118,
+    108
+   ]
+  },
+  {
+   "id": "alarm-system-location-alarm-1",
+   "name": "Alarm System",
+   "rarity": "Uncommon",
+   "icon": "icons/location_alarm_1.webp",
+   "iconSize": [
+    124,
+    198
+   ]
+  },
+  {
+   "id": "alarm-system-personal-alarm-1",
+   "name": "Alarm System",
+   "rarity": "Epic",
+   "icon": "icons/personal_alarm_1.webp",
+   "iconSize": [
+    124,
+    229
+   ]
+  },
+  {
+   "id": "alarm-system-clan-alarm-1",
+   "name": "Alarm System",
+   "rarity": "Legendary",
+   "icon": "icons/clan_alarm_1.webp",
+   "iconSize": [
+    118,
+    232
+   ]
+  },
+  {
+   "id": "alcohol",
+   "name": "Alcohol",
+   "rarity": "Common",
+   "icon": "icons/alcohol_box_1.webp",
+   "iconSize": [
+    67,
+    124
+   ]
+  },
+  {
+   "id": "alon-gia-necklace",
+   "name": "ALON GIA Necklace",
+   "rarity": "Uncommon",
+   "icon": "icons/necklace_1.webp",
+   "iconSize": [
+    124,
+    122
+   ]
+  },
+  {
+   "id": "alon-gia-ring",
+   "name": "ALON GIA Ring",
+   "rarity": "Uncommon",
+   "icon": "icons/ring_1.webp",
+   "iconSize": [
+    87,
+    92
+   ]
+  },
+  {
+   "id": "amber-shift-bottle",
+   "name": "Amber Shift Bottle",
+   "rarity": "Legendary",
+   "icon": "icons/alcohol_13.webp",
+   "iconSize": [
+    117,
+    225
+   ]
+  },
+  {
+   "id": "amethyst-in-case",
+   "name": "Amethyst in Case",
+   "rarity": "Legendary",
+   "icon": "icons/gemstone_5.webp",
+   "iconSize": [
+    106,
+    123
+   ]
+  },
+  {
+   "id": "amina-earrings",
+   "name": "AMINA Earrings",
+   "rarity": "Legendary",
+   "icon": "icons/earrings_2.webp",
+   "iconSize": [
+    101,
+    91
+   ]
+  },
+  {
+   "id": "amina-ring",
+   "name": "AMINA Ring",
+   "rarity": "Uncommon",
+   "icon": "icons/ring_2.webp",
+   "iconSize": [
+    83,
+    83
+   ]
+  },
+  {
+   "id": "ap-scalar-mk1",
+   "name": "AP Scalar Mk1",
+   "rarity": "Legendary",
+   "icon": "icons/apscalar_m1.webp",
+   "iconSize": [
+    256,
+    138
+   ]
+  },
+  {
+   "id": "ap-scalar-mk2",
+   "name": "AP Scalar Mk2",
+   "rarity": "Legendary",
+   "icon": "icons/apscalar_m2.webp",
+   "iconSize": [
+    256,
+    149
+   ]
+  },
+  {
+   "id": "ap-scalar-mk3",
+   "name": "AP Scalar Mk3",
+   "rarity": "Legendary",
+   "icon": "icons/apscalar_m3.webp",
+   "iconSize": [
+    256,
+    123
+   ]
+  },
+  {
+   "id": "assault-body-armor",
+   "name": "Assault Body Armor",
+   "rarity": "Epic",
+   "icon": "icons/vest3_m1.webp",
+   "iconSize": [
+    156,
+    226
+   ]
+  },
+  {
+   "id": "assault-rifle-ammo",
+   "name": "Assault Rifle Ammo",
+   "rarity": "Common",
+   "icon": "icons/rifle_ammo_1.webp",
+   "iconSize": [
+    101,
+    119
+   ]
+  },
+  {
+   "id": "aurora-mode-magazine",
+   "name": "AURORA MODE Magazine",
+   "rarity": "Uncommon",
+   "icon": "icons/journal_2.webp",
+   "iconSize": [
+    217,
+    124
+   ]
+  },
+  {
+   "id": "bad-habit-deck",
+   "name": "Bad Habit Deck",
+   "rarity": "Epic",
+   "icon": "icons/poker_cards_4.webp",
+   "iconSize": [
+    124,
+    114
+   ]
+  },
+  {
+   "id": "ballistic-chronograph",
+   "name": "Ballistic Chronograph",
+   "rarity": "Epic",
+   "icon": "icons/weapon_trinket_2.webp",
+   "iconSize": [
+    126,
+    128
+   ]
+  },
+  {
+   "id": "ballistics-computer",
+   "name": "Ballistics Computer",
+   "rarity": "Epic",
+   "icon": "icons/weapon_trinket_7.webp",
+   "iconSize": [
+    128,
+    118
+   ]
+  },
+  {
+   "id": "banknote-counter-1",
+   "name": "Banknote Counter",
+   "rarity": "Uncommon",
+   "icon": "icons/money_workbench_speedup_1.webp",
+   "iconSize": [
+    213,
+    188
+   ]
+  },
+  {
+   "id": "banknote-counter-2",
+   "name": "Banknote Counter",
+   "rarity": "Epic",
+   "icon": "icons/money_workbench_speedup_2.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "banknote-counter-3",
+   "name": "Banknote Counter",
+   "rarity": "Legendary",
+   "icon": "icons/money_workbench_speedup_3.webp",
+   "iconSize": [
+    232,
+    218
+   ]
+  },
+  {
+   "id": "basic-gunpowder-kit",
+   "name": "Basic Gunpowder Kit",
+   "rarity": "Uncommon",
+   "icon": "icons/gunpowder_1.webp",
+   "iconSize": [
+    125,
+    124
+   ]
+  },
+  {
+   "id": "bastion-body-armor",
+   "name": "Bastion Body Armor",
+   "rarity": "Exotic",
+   "icon": "icons/vest5_m1.webp",
+   "iconSize": [
+    217,
+    232
+   ]
+  },
+  {
+   "id": "beat-head-headphones",
+   "name": "Beat Head Headphones",
+   "rarity": "Legendary",
+   "icon": "icons/headphones_5.webp",
+   "iconSize": [
+    207,
+    124
+   ]
+  },
+  {
+   "id": "bench-vise",
+   "name": "Bench Vise",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_workbench_slot_1.webp",
+   "iconSize": [
+    228,
+    162
+   ]
+  },
+  {
+   "id": "big-egg-53",
+   "name": "BIG EGG #53",
+   "rarity": "Exotic",
+   "icon": "icons/egg_faberge_1.webp",
+   "iconSize": [
+    113,
+    232
+   ]
+  },
+  {
+   "id": "binoculars",
+   "name": "Binoculars",
+   "rarity": "Uncommon",
+   "icon": "icons/equipment_2.webp",
+   "iconSize": [
+    123,
+    104
+   ]
+  },
+  {
+   "id": "black-pirate-bottle",
+   "name": "Black Pirate Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_1.webp",
+   "iconSize": [
+    107,
+    230
+   ]
+  },
+  {
+   "id": "blood-pressure-monitor",
+   "name": "Blood Pressure Monitor",
+   "rarity": "Epic",
+   "icon": "icons/pharma_tools_4.webp",
+   "iconSize": [
+    217,
+    124
+   ]
+  },
+  {
+   "id": "bolt-cutter-bolt_cutter",
+   "name": "Bolt Cutter",
+   "rarity": "Uncommon",
+   "icon": "icons/bolt_cutter.webp",
+   "iconSize": [
+    232,
+    124
+   ]
+  },
+  {
+   "id": "bolt-cutter-super_bolt_cutter",
+   "name": "Bolt Cutter",
+   "rarity": "Legendary",
+   "icon": "icons/super_bolt_cutter.webp",
+   "iconSize": [
+    232,
+    124
+   ]
+  },
+  {
+   "id": "bradley-sanderson-card",
+   "name": "Bradley Sanderson Card",
+   "rarity": "Epic",
+   "icon": "icons/baseball_card_5.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "brake-rotor",
+   "name": "Brake Rotor",
+   "rarity": "Uncommon",
+   "icon": "icons/car_suspension_1.webp",
+   "iconSize": [
+    216,
+    226
+   ]
+  },
+  {
+   "id": "brick",
+   "name": "Brick",
+   "rarity": "Common",
+   "icon": "icons/drugs_bricket_1.webp",
+   "iconSize": [
+    124,
+    107
+   ]
+  },
+  {
+   "id": "broken-camera",
+   "name": "Broken Camera",
+   "rarity": "Common",
+   "icon": "icons/garbage_2.webp",
+   "iconSize": [
+    108,
+    89
+   ]
+  },
+  {
+   "id": "broken-laptop",
+   "name": "Broken Laptop",
+   "rarity": "Common",
+   "icon": "icons/garbage_3.webp",
+   "iconSize": [
+    232,
+    114
+   ]
+  },
+  {
+   "id": "broken-toaster",
+   "name": "Broken Toaster",
+   "rarity": "Common",
+   "icon": "icons/garbage_4.webp",
+   "iconSize": [
+    186,
+    179
+   ]
+  },
+  {
+   "id": "buletti-soltempra",
+   "name": "Buletti Soltempra",
+   "rarity": "Exotic",
+   "icon": "icons/buletti_soltempra.webp",
+   "iconSize": [
+    232,
+    226
+   ]
+  },
+  {
+   "id": "burex-condoms",
+   "name": "Burex Condoms",
+   "rarity": "Uncommon",
+   "icon": "icons/condoms_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "camping-stove",
+   "name": "Camping Stove",
+   "rarity": "Uncommon",
+   "icon": "icons/burner_1.webp",
+   "iconSize": [
+    123,
+    161
+   ]
+  },
+  {
+   "id": "candy",
+   "name": "Candy",
+   "rarity": "Legendary",
+   "icon": "icons/drugs_6.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "captains-badge",
+   "name": "Captain's Badge",
+   "rarity": "Legendary",
+   "icon": "icons/police_badge_3.webp",
+   "iconSize": [
+    124,
+    123
+   ]
+  },
+  {
+   "id": "car-compressor",
+   "name": "Car Compressor",
+   "rarity": "Epic",
+   "icon": "icons/car_parts_7.webp",
+   "iconSize": [
+    203,
+    128
+   ]
+  },
+  {
+   "id": "car-garage",
+   "name": "Car Garage",
+   "rarity": "Uncommon",
+   "icon": "icons/car_garage_1.webp",
+   "iconSize": [
+    230,
+    177
+   ]
+  },
+  {
+   "id": "car-headlight",
+   "name": "Car Headlight",
+   "rarity": "Uncommon",
+   "icon": "icons/car_parts_2.webp",
+   "iconSize": [
+    160,
+    124
+   ]
+  },
+  {
+   "id": "car-lift",
+   "name": "Car Lift",
+   "rarity": "Uncommon",
+   "icon": "icons/car_lift_1.webp",
+   "iconSize": [
+    219,
+    173
+   ]
+  },
+  {
+   "id": "car-parts",
+   "name": "Car Parts",
+   "rarity": "Common",
+   "icon": "icons/car_spare_parts_1.webp",
+   "iconSize": [
+    124,
+    115
+   ]
+  },
+  {
+   "id": "car-perfume",
+   "name": "Car Perfume",
+   "rarity": "Epic",
+   "icon": "icons/car_trinket_3.webp",
+   "iconSize": [
+    84,
+    124
+   ]
+  },
+  {
+   "id": "car-stereo",
+   "name": "Car Stereo",
+   "rarity": "Epic",
+   "icon": "icons/car_device_4.webp",
+   "iconSize": [
+    190,
+    124
+   ]
+  },
+  {
+   "id": "carabiner-set",
+   "name": "Carabiner Set",
+   "rarity": "Common",
+   "icon": "icons/equip_carbine_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "cargo-rack",
+   "name": "Cargo Rack",
+   "rarity": "Epic",
+   "icon": "icons/car_cargo_1.webp",
+   "iconSize": [
+    232,
+    222
+   ]
+  },
+  {
+   "id": "cargo-saw",
+   "name": "Cargo Saw",
+   "rarity": "Epic",
+   "icon": "icons/cargo_workbench_circular_saw_1.webp",
+   "iconSize": [
+    199,
+    167
+   ]
+  },
+  {
+   "id": "cargo-sheet-1",
+   "name": "Cargo Sheet",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_manifest_1_cumulative.webp",
+   "iconSize": [
+    197,
+    128
+   ]
+  },
+  {
+   "id": "cargo-sheet-1-full",
+   "name": "Cargo Sheet",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_manifest_1_full.webp",
+   "iconSize": [
+    219,
+    128
+   ]
+  },
+  {
+   "id": "cargo-sheet-2",
+   "name": "Cargo Sheet",
+   "rarity": "Epic",
+   "icon": "icons/cargo_manifest_2_cumulative.webp",
+   "iconSize": [
+    222,
+    128
+   ]
+  },
+  {
+   "id": "cargo-sheet-2-full",
+   "name": "Cargo Sheet",
+   "rarity": "Epic",
+   "icon": "icons/cargo_manifest_2_full.webp",
+   "iconSize": [
+    214,
+    128
+   ]
+  },
+  {
+   "id": "cargo-sheet-3",
+   "name": "Cargo Sheet",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_manifest_3_cumulative.webp",
+   "iconSize": [
+    197,
+    128
+   ]
+  },
+  {
+   "id": "cargo-sheet-3-full",
+   "name": "Cargo Sheet",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_manifest_3_full.webp",
+   "iconSize": [
+    219,
+    128
+   ]
+  },
+  {
+   "id": "cargo-workbench",
+   "name": "Cargo Workbench",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_workbench_1.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash",
+   "rarity": "Uncommon",
+   "icon": "icons/cash_1.webp",
+   "iconSize": [
+    124,
+    107
+   ]
+  },
+  {
+   "id": "cb45-mk1",
+   "name": "CB45 Mk1",
+   "rarity": "Uncommon",
+   "icon": "icons/cb45_m1.webp",
+   "iconSize": [
+    256,
+    130
+   ]
+  },
+  {
+   "id": "cb45-mk2",
+   "name": "CB45 Mk2",
+   "rarity": "Uncommon",
+   "icon": "icons/cb45_m2.webp",
+   "iconSize": [
+    256,
+    140
+   ]
+  },
+  {
+   "id": "cb45-mk3",
+   "name": "CB45 Mk3",
+   "rarity": "Uncommon",
+   "icon": "icons/cb45_m3.webp",
+   "iconSize": [
+    256,
+    108
+   ]
+  },
+  {
+   "id": "cheap-antiques",
+   "name": "Cheap Antiques",
+   "rarity": "Common",
+   "icon": "icons/antique_set_1.webp",
+   "iconSize": [
+    124,
+    102
+   ]
+  },
+  {
+   "id": "cheap-car-stereo",
+   "name": "Cheap Car Stereo",
+   "rarity": "Uncommon",
+   "icon": "icons/car_device_2.webp",
+   "iconSize": [
+    210,
+    113
+   ]
+  },
+  {
+   "id": "chemical-converter",
+   "name": "Chemical Converter",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_production_workbench_upgrade_converter_1.webp",
+   "iconSize": [
+    207,
+    199
+   ]
+  },
+  {
+   "id": "chemical-laboratory",
+   "name": "Chemical Laboratory",
+   "rarity": "Epic",
+   "icon": "icons/meth_lab_1.webp",
+   "iconSize": [
+    232,
+    177
+   ]
+  },
+  {
+   "id": "chemical-reactor-1",
+   "name": "Chemical Reactor",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_production_workbench_1.webp",
+   "iconSize": [
+    208,
+    199
+   ]
+  },
+  {
+   "id": "chemical-reactor-2",
+   "name": "Chemical Reactor",
+   "rarity": "Epic",
+   "icon": "icons/cargo_production_workbench_2.webp",
+   "iconSize": [
+    191,
+    192
+   ]
+  },
+  {
+   "id": "chemical-reactor-3",
+   "name": "Chemical Reactor",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_production_workbench_3.webp",
+   "iconSize": [
+    208,
+    199
+   ]
+  },
+  {
+   "id": "chewing-gum",
+   "name": "Chewing Gum",
+   "rarity": "Epic",
+   "icon": "icons/drugs_5.webp",
+   "iconSize": [
+    124,
+    120
+   ]
+  },
+  {
+   "id": "chipardi-earrings",
+   "name": "CHIPARDI Earrings",
+   "rarity": "Epic",
+   "icon": "icons/earrings_5.webp",
+   "iconSize": [
+    114,
+    96
+   ]
+  },
+  {
+   "id": "chipardi-necklace",
+   "name": "CHIPARDI Necklace",
+   "rarity": "Uncommon",
+   "icon": "icons/necklace_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "chronograph",
+   "name": "Chronograph",
+   "rarity": "Epic",
+   "icon": "icons/weapon_trinket_6.webp",
+   "iconSize": [
+    123,
+    124
+   ]
+  },
+  {
+   "id": "circum-360-camera",
+   "name": "CIRCUM 360 Camera",
+   "rarity": "Epic",
+   "icon": "icons/camera_3.webp",
+   "iconSize": [
+    89,
+    118
+   ]
+  },
+  {
+   "id": "clipper-lighter",
+   "name": "Clipper Lighter",
+   "rarity": "Epic",
+   "icon": "icons/lighter_4.webp",
+   "iconSize": [
+    96,
+    123
+   ]
+  },
+  {
+   "id": "code-tablet-1",
+   "name": "Code Tablet",
+   "rarity": "Epic",
+   "icon": "icons/tablet_1_cumulative.webp",
+   "iconSize": [
+    197,
+    124
+   ]
+  },
+  {
+   "id": "code-tablet-1-full",
+   "name": "Code Tablet",
+   "rarity": "Epic",
+   "icon": "icons/tablet_1_full.webp",
+   "iconSize": [
+    197,
+    124
+   ]
+  },
+  {
+   "id": "collectible-multitool",
+   "name": "Collectible Multitool",
+   "rarity": "Legendary",
+   "icon": "icons/equipment_11.webp",
+   "iconSize": [
+    128,
+    125
+   ]
+  },
+  {
+   "id": "collection-table",
+   "name": "Collection Table",
+   "rarity": "Uncommon",
+   "icon": "icons/collection_table.webp",
+   "iconSize": [
+    208,
+    199
+   ]
+  },
+  {
+   "id": "collectitoy-1-figure",
+   "name": "CollectiToy #1 Figure",
+   "rarity": "Uncommon",
+   "icon": "icons/toy_1.webp",
+   "iconSize": [
+    121,
+    222
+   ]
+  },
+  {
+   "id": "collectitoy-2-figure",
+   "name": "CollectiToy #2 Figure",
+   "rarity": "Uncommon",
+   "icon": "icons/toy_2.webp",
+   "iconSize": [
+    118,
+    221
+   ]
+  },
+  {
+   "id": "collectitoy-3-figure",
+   "name": "CollectiToy #3 Figure",
+   "rarity": "Epic",
+   "icon": "icons/toy_3.webp",
+   "iconSize": [
+    119,
+    222
+   ]
+  },
+  {
+   "id": "collectitoy-4-figure",
+   "name": "CollectiToy #4 Figure",
+   "rarity": "Epic",
+   "icon": "icons/toy_4.webp",
+   "iconSize": [
+    100,
+    230
+   ]
+  },
+  {
+   "id": "collectitoy-x-ta",
+   "name": "CollectiToy x TA",
+   "rarity": "Legendary",
+   "icon": "icons/toy_5.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "concrete-fence",
+   "name": "Concrete Fence",
+   "rarity": "Legendary",
+   "icon": "icons/wall_4.webp",
+   "iconSize": [
+    232,
+    208
+   ]
+  },
+  {
+   "id": "consteran-watch",
+   "name": "CONSTERAN Watch",
+   "rarity": "Uncommon",
+   "icon": "icons/watch_2.webp",
+   "iconSize": [
+    124,
+    113
+   ]
+  },
+  {
+   "id": "context-condoms",
+   "name": "Context Condoms",
+   "rarity": "Uncommon",
+   "icon": "icons/condoms_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "contraband-workbench",
+   "name": "Contraband Workbench",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_exchange_workbench_1.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "copper-pitcher",
+   "name": "Copper Pitcher",
+   "rarity": "Uncommon",
+   "icon": "icons/antique_6.webp",
+   "iconSize": [
+    120,
+    231
+   ]
+  },
+  {
+   "id": "cosmetic-ampule",
+   "name": "Cosmetic Ampule",
+   "rarity": "Legendary",
+   "icon": "icons/vial_5.webp",
+   "iconSize": [
+    119,
+    124
+   ]
+  },
+  {
+   "id": "costume-jewelry",
+   "name": "Costume Jewelry",
+   "rarity": "Common",
+   "icon": "icons/jewelry_pouch_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "crystalline-powder-1",
+   "name": "Crystalline Powder",
+   "rarity": "Uncommon",
+   "icon": "icons/lab_crystal_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "crystalline-powder-2",
+   "name": "Crystalline Powder",
+   "rarity": "Epic",
+   "icon": "icons/lab_crystal_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "crystalline-powder-3",
+   "name": "Crystalline Powder",
+   "rarity": "Legendary",
+   "icon": "icons/lab_crystal_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "cyber-collectible-knife",
+   "name": "Cyber Collectible Knife",
+   "rarity": "Epic",
+   "icon": "icons/blade_4.webp",
+   "iconSize": [
+    227,
+    114
+   ]
+  },
+  {
+   "id": "d-max-smartphone",
+   "name": "D-MAX Smartphone",
+   "rarity": "Uncommon",
+   "icon": "icons/phone_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "damon-strickland-card",
+   "name": "Damon Strickland Card",
+   "rarity": "Uncommon",
+   "icon": "icons/baseball_card_2.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "dashcam",
+   "name": "Dashcam",
+   "rarity": "Epic",
+   "icon": "icons/car_device_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "decoder-3",
+   "name": "Decoder",
+   "rarity": "Legendary",
+   "icon": "icons/decoder_3.webp",
+   "iconSize": [
+    232,
+    117
+   ]
+  },
+  {
+   "id": "decoder-2",
+   "name": "Decoder",
+   "rarity": "Epic",
+   "icon": "icons/decoder_2.webp",
+   "iconSize": [
+    195,
+    121
+   ]
+  },
+  {
+   "id": "decoder-1",
+   "name": "Decoder",
+   "rarity": "Uncommon",
+   "icon": "icons/decoder_1.webp",
+   "iconSize": [
+    207,
+    108
+   ]
+  },
+  {
+   "id": "deity-statue",
+   "name": "Deity Statue",
+   "rarity": "Epic",
+   "icon": "icons/antique_1.webp",
+   "iconSize": [
+    124,
+    208
+   ]
+  },
+  {
+   "id": "dental-loupes",
+   "name": "Dental Loupes",
+   "rarity": "Legendary",
+   "icon": "icons/pharma_tools_5.webp",
+   "iconSize": [
+    128,
+    127
+   ]
+  },
+  {
+   "id": "deposit-box-keys-1",
+   "name": "Deposit Box Keys",
+   "rarity": "Legendary",
+   "icon": "icons/deposit_box_1_cumulative.webp",
+   "iconSize": [
+    124,
+    123
+   ]
+  },
+  {
+   "id": "deposit-box-keys-1-full",
+   "name": "Deposit Box Keys",
+   "rarity": "Legendary",
+   "icon": "icons/deposit_box_1_full.webp",
+   "iconSize": [
+    124,
+    122
+   ]
+  },
+  {
+   "id": "diamond-breeze-bottle",
+   "name": "Diamond Breeze Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_3.webp",
+   "iconSize": [
+    102,
+    231
+   ]
+  },
+  {
+   "id": "diamond-in-case",
+   "name": "Diamond in Case",
+   "rarity": "Exotic",
+   "icon": "icons/gemstone_1.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "digital-soul-comic-book",
+   "name": "DIGITAL SOUL Comic Book",
+   "rarity": "Epic",
+   "icon": "icons/comics_3.webp",
+   "iconSize": [
+    195,
+    124
+   ]
+  },
+  {
+   "id": "dp-9-mk1",
+   "name": "DP-9 Mk1",
+   "rarity": "Uncommon",
+   "icon": "icons/dp9_m1.webp",
+   "iconSize": [
+    159,
+    116
+   ]
+  },
+  {
+   "id": "dp-9-mk2",
+   "name": "DP-9 Mk2",
+   "rarity": "Uncommon",
+   "icon": "icons/dp9_m2.webp",
+   "iconSize": [
+    252,
+    125
+   ]
+  },
+  {
+   "id": "drill",
+   "name": "Drill",
+   "rarity": "Legendary",
+   "icon": "icons/drill_1.webp",
+   "iconSize": [
+    256,
+    174
+   ]
+  },
+  {
+   "id": "drm-14-mk1",
+   "name": "DRM-14 Mk1",
+   "rarity": "Legendary",
+   "icon": "icons/drm14_m1.webp",
+   "iconSize": [
+    256,
+    66
+   ]
+  },
+  {
+   "id": "drm-14-mk2",
+   "name": "DRM-14 Mk2",
+   "rarity": "Legendary",
+   "icon": "icons/drm14_m2.webp",
+   "iconSize": [
+    256,
+    83
+   ]
+  },
+  {
+   "id": "drm-14-mk3",
+   "name": "DRM-14 Mk3",
+   "rarity": "Legendary",
+   "icon": "icons/drm14_m3.webp",
+   "iconSize": [
+    256,
+    72
+   ]
+  },
+  {
+   "id": "drone-controller",
+   "name": "Drone Controller",
+   "rarity": "Legendary",
+   "icon": "icons/weapon_trinket_3.webp",
+   "iconSize": [
+    128,
+    128
+   ]
+  },
+  {
+   "id": "ds-max-headphones",
+   "name": "DS MAX Headphones",
+   "rarity": "Epic",
+   "icon": "icons/headphones_3.webp",
+   "iconSize": [
+    191,
+    124
+   ]
+  },
+  {
+   "id": "duchee-perfume",
+   "name": "DUCHEE Perfume",
+   "rarity": "Legendary",
+   "icon": "icons/perfume_5.webp",
+   "iconSize": [
+    103,
+    116
+   ]
+  },
+  {
+   "id": "dw-04",
+   "name": "DW-04",
+   "rarity": "Uncommon",
+   "icon": "icons/car_parts_4.webp",
+   "iconSize": [
+    48,
+    121
+   ]
+  },
+  {
+   "id": "eason-mckinley-card",
+   "name": "Eason McKinley Card",
+   "rarity": "Legendary",
+   "icon": "icons/baseball_card_1.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "eclipse-bottle",
+   "name": "Eclipse Bottle",
+   "rarity": "Epic",
+   "icon": "icons/alcohol_6.webp",
+   "iconSize": [
+    124,
+    222
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "ECU",
+   "rarity": "Uncommon",
+   "icon": "icons/car_ecu_1.webp",
+   "iconSize": [
+    178,
+    125
+   ]
+  },
+  {
+   "id": "electronic-fuse-1",
+   "name": "Electronic Fuse",
+   "rarity": "Uncommon",
+   "icon": "icons/defense_module_1.webp",
+   "iconSize": [
+    103,
+    196
+   ]
+  },
+  {
+   "id": "electronic-fuse-3",
+   "name": "Electronic Fuse",
+   "rarity": "Legendary",
+   "icon": "icons/defense_module_3.webp",
+   "iconSize": [
+    103,
+    196
+   ]
+  },
+  {
+   "id": "electronic-fuse-2",
+   "name": "Electronic Fuse",
+   "rarity": "Epic",
+   "icon": "icons/defense_module_2.webp",
+   "iconSize": [
+    103,
+    196
+   ]
+  },
+  {
+   "id": "electronics",
+   "name": "Electronics",
+   "rarity": "Common",
+   "icon": "icons/electronics_box_1.webp",
+   "iconSize": [
+    148,
+    124
+   ]
+  },
+  {
+   "id": "emerald-in-case",
+   "name": "Emerald in Case",
+   "rarity": "Legendary",
+   "icon": "icons/gemstone_4.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "eos-900-camera",
+   "name": "EOS 900 Camera",
+   "rarity": "Uncommon",
+   "icon": "icons/camera_1.webp",
+   "iconSize": [
+    113,
+    101
+   ]
+  },
+  {
+   "id": "eviction-right",
+   "name": "Eviction Right",
+   "rarity": "Structure",
+   "icon": "icons/evict_plot_1.webp",
+   "iconSize": [
+    230,
+    217
+   ]
+  },
+  {
+   "id": "evidence",
+   "name": "Evidence",
+   "rarity": "Evidence",
+   "icon": "icons/police_evidence_1.webp",
+   "iconSize": [
+    228,
+    116
+   ]
+  },
+  {
+   "id": "exotic-tool",
+   "name": "Exotic Tool",
+   "rarity": "Legendary",
+   "icon": "icons/dildo_1.webp",
+   "iconSize": [
+    230,
+    124
+   ]
+  },
+  {
+   "id": "fan",
+   "name": "Fan",
+   "rarity": "Uncommon",
+   "icon": "icons/fan_1.webp",
+   "iconSize": [
+    144,
+    218
+   ]
+  },
+  {
+   "id": "farm-fence",
+   "name": "Farm Fence",
+   "rarity": "Common",
+   "icon": "icons/wall_1.webp",
+   "iconSize": [
+    232,
+    198
+   ]
+  },
+  {
+   "id": "field-ration",
+   "name": "Field Ration",
+   "rarity": "Uncommon",
+   "icon": "icons/equipment_4.webp",
+   "iconSize": [
+    225,
+    121
+   ]
+  },
+  {
+   "id": "field-stove",
+   "name": "Field Stove",
+   "rarity": "Epic",
+   "icon": "icons/burner_2.webp",
+   "iconSize": [
+    123,
+    190
+   ]
+  },
+  {
+   "id": "fine-wine-bottle",
+   "name": "Fine Wine Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_7.webp",
+   "iconSize": [
+    77,
+    229
+   ]
+  },
+  {
+   "id": "first-aid-cabinet",
+   "name": "First Aid Cabinet",
+   "rarity": "Uncommon",
+   "icon": "icons/first_aid_cabinet_1.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "flash-grenade",
+   "name": "Flash Grenade",
+   "rarity": "Epic",
+   "icon": "icons/flash_grenade_1.webp",
+   "iconSize": [
+    114,
+    124
+   ]
+  },
+  {
+   "id": "flers-perfume",
+   "name": "FLERS Perfume",
+   "rarity": "Uncommon",
+   "icon": "icons/perfume_2.webp",
+   "iconSize": [
+    93,
+    123
+   ]
+  },
+  {
+   "id": "flip-ring-smartphone",
+   "name": "Flip Ring Smartphone",
+   "rarity": "Epic",
+   "icon": "icons/phone_4.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "fluffy-handcuffs",
+   "name": "Fluffy Handcuffs",
+   "rarity": "Epic",
+   "icon": "icons/fluffy_cuffs_1.webp",
+   "iconSize": [
+    207,
+    121
+   ]
+  },
+  {
+   "id": "frag-grenade",
+   "name": "Frag Grenade",
+   "rarity": "Legendary",
+   "icon": "icons/frag_grenade_1.webp",
+   "iconSize": [
+    101,
+    114
+   ]
+  },
+  {
+   "id": "fragile-figurine",
+   "name": "Fragile Figurine",
+   "rarity": "Collectible",
+   "icon": "icons/figurine_1.webp",
+   "iconSize": [
+    88,
+    232
+   ]
+  },
+  {
+   "id": "fukurou-tensa",
+   "name": "Fukurou Tensa",
+   "rarity": "Uncommon",
+   "icon": "icons/fukurou_tensa.webp",
+   "iconSize": [
+    232,
+    231
+   ]
+  },
+  {
+   "id": "g-cube-console",
+   "name": "G-Cube Console",
+   "rarity": "Epic",
+   "icon": "icons/console_4.webp",
+   "iconSize": [
+    216,
+    204
+   ]
+  },
+  {
+   "id": "g-flow-smartphone",
+   "name": "G-FLOW Smartphone",
+   "rarity": "Uncommon",
+   "icon": "icons/phone_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "gas-grenade",
+   "name": "Gas Grenade",
+   "rarity": "Legendary",
+   "icon": "icons/gas_grenade_1.webp",
+   "iconSize": [
+    115,
+    124
+   ]
+  },
+  {
+   "id": "glass-cutter",
+   "name": "Glass Cutter",
+   "rarity": "Legendary",
+   "icon": "icons/glass_cutter_1.webp",
+   "iconSize": [
+    186,
+    128
+   ]
+  },
+  {
+   "id": "glucometer",
+   "name": "Glucometer",
+   "rarity": "Epic",
+   "icon": "icons/pharma_tools_3.webp",
+   "iconSize": [
+    104,
+    119
+   ]
+  },
+  {
+   "id": "gold-bar",
+   "name": "Gold Bar",
+   "rarity": "Legendary",
+   "icon": "icons/gold_bar_1.webp",
+   "iconSize": [
+    188,
+    124
+   ]
+  },
+  {
+   "id": "golden-cat-statue",
+   "name": "Golden Cat Statue",
+   "rarity": "Epic",
+   "icon": "icons/antique_2.webp",
+   "iconSize": [
+    124,
+    196
+   ]
+  },
+  {
+   "id": "golden-disc",
+   "name": "Golden Disc",
+   "rarity": "Exotic",
+   "icon": "icons/vinyl_2.webp",
+   "iconSize": [
+    197,
+    124
+   ]
+  },
+  {
+   "id": "golden-jaguar-bottle",
+   "name": "Golden Jaguar Bottle",
+   "rarity": "Legendary",
+   "icon": "icons/alcohol_5.webp",
+   "iconSize": [
+    98,
+    229
+   ]
+  },
+  {
+   "id": "goodhouse-toaster",
+   "name": "Goodhouse Toaster",
+   "rarity": "Common",
+   "icon": "icons/toaster_1.webp",
+   "iconSize": [
+    187,
+    179
+   ]
+  },
+  {
+   "id": "grenade-launcher-shell",
+   "name": "Grenade Launcher Shell",
+   "rarity": "Legendary",
+   "icon": "icons/grenade_launcher_shell_1.webp",
+   "iconSize": [
+    232,
+    113
+   ]
+  },
+  {
+   "id": "grow-room",
+   "name": "Grow Room",
+   "rarity": "Epic",
+   "icon": "icons/narco_farm_1.webp",
+   "iconSize": [
+    232,
+    177
+   ]
+  },
+  {
+   "id": "grow-table",
+   "name": "Grow Table",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_charge_workbench_garden_bed.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "guddi-earrings",
+   "name": "GUDDI Earrings",
+   "rarity": "Uncommon",
+   "icon": "icons/earrings_1.webp",
+   "iconSize": [
+    105,
+    112
+   ]
+  },
+  {
+   "id": "guddi-necklace",
+   "name": "GUDDI Necklace",
+   "rarity": "Uncommon",
+   "icon": "icons/necklace_2.webp",
+   "iconSize": [
+    124,
+    122
+   ]
+  },
+  {
+   "id": "guddi-ring",
+   "name": "GUDDI Ring",
+   "rarity": "Epic",
+   "icon": "icons/ring_3.webp",
+   "iconSize": [
+    75,
+    86
+   ]
+  },
+  {
+   "id": "gun-cleaning-kit",
+   "name": "Gun Cleaning Kit",
+   "rarity": "Uncommon",
+   "icon": "icons/weapon_cleaning_1.webp",
+   "iconSize": [
+    215,
+    126
+   ]
+  },
+  {
+   "id": "gun-grease",
+   "name": "Gun Grease",
+   "rarity": "Uncommon",
+   "icon": "icons/gun_grease_1.webp",
+   "iconSize": [
+    39,
+    118
+   ]
+  },
+  {
+   "id": "gyroscope",
+   "name": "Gyroscope",
+   "rarity": "Uncommon",
+   "icon": "icons/weapon_trinket_1.webp",
+   "iconSize": [
+    99,
+    99
+   ]
+  },
+  {
+   "id": "hanging-dice",
+   "name": "Hanging Dice",
+   "rarity": "Uncommon",
+   "icon": "icons/car_trinket_1.webp",
+   "iconSize": [
+    124,
+    121
+   ]
+  },
+  {
+   "id": "happy-forester-bottle",
+   "name": "Happy Forester Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_4.webp",
+   "iconSize": [
+    83,
+    231
+   ]
+  },
+  {
+   "id": "harley-wanger-card",
+   "name": "Harley Wanger Card",
+   "rarity": "Exotic",
+   "icon": "icons/baseball_card_6.webp",
+   "iconSize": [
+    124,
+    118
+   ]
+  },
+  {
+   "id": "harris-500-mk1",
+   "name": "Harris 500 Mk1",
+   "rarity": "Uncommon",
+   "icon": "icons/harris500_m1.webp",
+   "iconSize": [
+    256,
+    59
+   ]
+  },
+  {
+   "id": "harris-500-mk2",
+   "name": "Harris 500 Mk2",
+   "rarity": "Uncommon",
+   "icon": "icons/harris500_m2.webp",
+   "iconSize": [
+    256,
+    76
+   ]
+  },
+  {
+   "id": "harris-500-mk3",
+   "name": "Harris 500 Mk3",
+   "rarity": "Uncommon",
+   "icon": "icons/harris500_m3.webp",
+   "iconSize": [
+    256,
+    64
+   ]
+  },
+  {
+   "id": "harvest-package-1",
+   "name": "Harvest Package",
+   "rarity": "Uncommon",
+   "icon": "icons/bush_drugs_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "harvest-package-2",
+   "name": "Harvest Package",
+   "rarity": "Epic",
+   "icon": "icons/bush_drugs_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "harvest-package-3",
+   "name": "Harvest Package",
+   "rarity": "Legendary",
+   "icon": "icons/bush_drugs_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "hd-x900-graphics-card",
+   "name": "HD X900 Graphics Card",
+   "rarity": "Uncommon",
+   "icon": "icons/graphics_card_1.webp",
+   "iconSize": [
+    219,
+    124
+   ]
+  },
+  {
+   "id": "heavy-body-armor",
+   "name": "Heavy Body Armor",
+   "rarity": "Legendary",
+   "icon": "icons/vest4_m1.webp",
+   "iconSize": [
+    217,
+    228
+   ]
+  },
+  {
+   "id": "helgrim-comic-book",
+   "name": "HELGRIM Comic Book",
+   "rarity": "Uncommon",
+   "icon": "icons/comics_1.webp",
+   "iconSize": [
+    195,
+    124
+   ]
+  },
+  {
+   "id": "helipad",
+   "name": "Helipad",
+   "rarity": "Legendary",
+   "icon": "icons/helicopter_garage_1.webp",
+   "iconSize": [
+    226,
+    182
+   ]
+  },
+  {
+   "id": "high-performance-ecu",
+   "name": "High-performance ECU",
+   "rarity": "Legendary",
+   "icon": "icons/car_ecu_3.webp",
+   "iconSize": [
+    178,
+    125
+   ]
+  },
+  {
+   "id": "high-precision-stove",
+   "name": "High-precision Stove",
+   "rarity": "Legendary",
+   "icon": "icons/burner_3.webp",
+   "iconSize": [
+    123,
+    197
+   ]
+  },
+  {
+   "id": "hubrid-laptop",
+   "name": "HUBRID Laptop",
+   "rarity": "Epic",
+   "icon": "icons/laptop_3.webp",
+   "iconSize": [
+    192,
+    124
+   ]
+  },
+  {
+   "id": "id-card-5",
+   "name": "ID Card",
+   "rarity": "Exotic",
+   "icon": "icons/vip_key_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "id-card-4",
+   "name": "ID Card",
+   "rarity": "Exotic",
+   "icon": "icons/vip_key_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "imperial-collectible-knife",
+   "name": "Imperial Collectible Knife",
+   "rarity": "Uncommon",
+   "icon": "icons/blade_1.webp",
+   "iconSize": [
+    198,
+    95
+   ]
+  },
+  {
+   "id": "improved-ecu",
+   "name": "Improved ECU",
+   "rarity": "Epic",
+   "icon": "icons/car_ecu_2.webp",
+   "iconSize": [
+    178,
+    125
+   ]
+  },
+  {
+   "id": "improved-evaporator",
+   "name": "Improved Evaporator",
+   "rarity": "Epic",
+   "icon": "icons/cargo_charge_workbench_upgrade_evaporator_1.webp",
+   "iconSize": [
+    210,
+    149
+   ]
+  },
+  {
+   "id": "improved-intercooler",
+   "name": "Improved Intercooler",
+   "rarity": "Legendary",
+   "icon": "icons/car_engine_cooling_2.webp",
+   "iconSize": [
+    207,
+    124
+   ]
+  },
+  {
+   "id": "improved-turbo-kit",
+   "name": "Improved Turbo Kit",
+   "rarity": "Legendary",
+   "icon": "icons/car_turbocharger_2.webp",
+   "iconSize": [
+    192,
+    108
+   ]
+  },
+  {
+   "id": "industrial-engine",
+   "name": "Industrial Engine",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_production_workbench_upgrade_engine_1.webp",
+   "iconSize": [
+    215,
+    152
+   ]
+  },
+  {
+   "id": "industrial-freezer-1",
+   "name": "Industrial Freezer",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_charge_workbench_lab_freezer_1.webp",
+   "iconSize": [
+    181,
+    196
+   ]
+  },
+  {
+   "id": "industrial-freezer-2",
+   "name": "Industrial Freezer",
+   "rarity": "Epic",
+   "icon": "icons/cargo_charge_workbench_lab_freezer_2.webp",
+   "iconSize": [
+    191,
+    192
+   ]
+  },
+  {
+   "id": "industrial-freezer-3",
+   "name": "Industrial Freezer",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_charge_workbench_lab_freezer_3.webp",
+   "iconSize": [
+    191,
+    192
+   ]
+  },
+  {
+   "id": "industrial-thermometer",
+   "name": "Industrial Thermometer",
+   "rarity": "Epic",
+   "icon": "icons/cargo_production_workbench_upgrade_thermometer_1.webp",
+   "iconSize": [
+    210,
+    180
+   ]
+  },
+  {
+   "id": "infinity-perfume",
+   "name": "INFINITY Perfume",
+   "rarity": "Epic",
+   "icon": "icons/perfume_1.webp",
+   "iconSize": [
+    92,
+    124
+   ]
+  },
+  {
+   "id": "injector-1",
+   "name": "Injector",
+   "rarity": "Epic",
+   "icon": "icons/injector_1.webp",
+   "iconSize": [
+    111,
+    121
+   ]
+  },
+  {
+   "id": "injector-2",
+   "name": "Injector",
+   "rarity": "Legendary",
+   "icon": "icons/injector_2.webp",
+   "iconSize": [
+    116,
+    119
+   ]
+  },
+  {
+   "id": "intercooler",
+   "name": "Intercooler",
+   "rarity": "Epic",
+   "icon": "icons/car_engine_cooling_1.webp",
+   "iconSize": [
+    207,
+    124
+   ]
+  },
+  {
+   "id": "ise-s770-camera",
+   "name": "ISE S770 Camera",
+   "rarity": "Uncommon",
+   "icon": "icons/camera_2.webp",
+   "iconSize": [
+    108,
+    89
+   ]
+  },
+  {
+   "id": "jack",
+   "name": "Jack",
+   "rarity": "Epic",
+   "icon": "icons/car_parts_3.webp",
+   "iconSize": [
+    232,
+    124
+   ]
+  },
+  {
+   "id": "jammer",
+   "name": "Jammer",
+   "rarity": "Exotic",
+   "icon": "icons/auto_flipper_1.webp",
+   "iconSize": [
+    113,
+    124
+   ]
+  },
+  {
+   "id": "jokers-choice-deck",
+   "name": "Joker's Choice Deck",
+   "rarity": "Legendary",
+   "icon": "icons/poker_cards_5.webp",
+   "iconSize": [
+    124,
+    115
+   ]
+  },
+  {
+   "id": "jp-7-mk1",
+   "name": "JP-7 Mk1",
+   "rarity": "Epic",
+   "icon": "icons/jp7_m1.webp",
+   "iconSize": [
+    256,
+    136
+   ]
+  },
+  {
+   "id": "jp-7-mk2",
+   "name": "JP-7 Mk2",
+   "rarity": "Epic",
+   "icon": "icons/jp7_m2.webp",
+   "iconSize": [
+    256,
+    157
+   ]
+  },
+  {
+   "id": "jp-7-mk3",
+   "name": "JP-7 Mk3",
+   "rarity": "Epic",
+   "icon": "icons/jp7_m3.webp",
+   "iconSize": [
+    256,
+    145
+   ]
+  },
+  {
+   "id": "k9-body-armor",
+   "name": "K9 Body Armor",
+   "rarity": "Legendary",
+   "icon": "icons/equipment_6.webp",
+   "iconSize": [
+    220,
+    218
+   ]
+  },
+  {
+   "id": "kairo-comic-book",
+   "name": "KAIRO Comic Book",
+   "rarity": "Epic",
+   "icon": "icons/comics_4.webp",
+   "iconSize": [
+    195,
+    124
+   ]
+  },
+  {
+   "id": "keke-cigarettes",
+   "name": "KeKe Cigarettes",
+   "rarity": "Uncommon",
+   "icon": "icons/cigar_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "key-ten-do-console",
+   "name": "Key-Ten-Do Console",
+   "rarity": "Uncommon",
+   "icon": "icons/console_1.webp",
+   "iconSize": [
+    219,
+    124
+   ]
+  },
+  {
+   "id": "keycard-3",
+   "name": "Keycard",
+   "rarity": "Legendary",
+   "icon": "icons/vip_key_3.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "keycard-6",
+   "name": "Keycard",
+   "rarity": "Legendary",
+   "icon": "icons/vip_key_6.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "keycard-1",
+   "name": "Keycard",
+   "rarity": "Legendary",
+   "icon": "icons/vip_key_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "keycard-2",
+   "name": "Keycard",
+   "rarity": "Legendary",
+   "icon": "icons/vip_key_2.webp",
+   "iconSize": [
+    124,
+    116
+   ]
+  },
+  {
+   "id": "king-s-reserve-bottle",
+   "name": "King’s Reserve Bottle",
+   "rarity": "Exotic",
+   "icon": "icons/alcohol_15.webp",
+   "iconSize": [
+    124,
+    229
+   ]
+  },
+  {
+   "id": "kl-545-mk1",
+   "name": "KL-545 Mk1",
+   "rarity": "Uncommon",
+   "icon": "icons/kl545_m1.webp",
+   "iconSize": [
+    256,
+    80
+   ]
+  },
+  {
+   "id": "kl-545-mk2",
+   "name": "KL-545 Mk2",
+   "rarity": "Uncommon",
+   "icon": "icons/kl545_m2.webp",
+   "iconSize": [
+    256,
+    100
+   ]
+  },
+  {
+   "id": "kl-545-mk3",
+   "name": "KL-545 Mk3",
+   "rarity": "Uncommon",
+   "icon": "icons/kl545_m3.webp",
+   "iconSize": [
+    256,
+    87
+   ]
+  },
+  {
+   "id": "krystal-authority-bottle",
+   "name": "Krystal Authority Bottle",
+   "rarity": "Legendary",
+   "icon": "icons/alcohol_12.webp",
+   "iconSize": [
+    103,
+    232
+   ]
+  },
+  {
+   "id": "krystal-light-bottle",
+   "name": "Krystal Light Bottle",
+   "rarity": "Epic",
+   "icon": "icons/alcohol_2.webp",
+   "iconSize": [
+    113,
+    225
+   ]
+  },
+  {
+   "id": "lab-table",
+   "name": "Lab Table",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_workbench_lab_table_1.webp",
+   "iconSize": [
+    208,
+    199
+   ]
+  },
+  {
+   "id": "label-printer-1",
+   "name": "Label Printer",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_exchange_workbench_speedup_upgrade_1.webp",
+   "iconSize": [
+    213,
+    147
+   ]
+  },
+  {
+   "id": "label-printer-2",
+   "name": "Label Printer",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_exchange_workbench_speedup_upgrade_2.webp",
+   "iconSize": [
+    213,
+    147
+   ]
+  },
+  {
+   "id": "laboratory-scales",
+   "name": "Laboratory Scales",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_open_workbench_upgrade_additional_slot_2.webp",
+   "iconSize": [
+    226,
+    134
+   ]
+  },
+  {
+   "id": "lacrocas-perfume",
+   "name": "LACROCAS Perfume",
+   "rarity": "Epic",
+   "icon": "icons/perfume_4.webp",
+   "iconSize": [
+    88,
+    124
+   ]
+  },
+  {
+   "id": "land-plot-title-1",
+   "name": "Land Plot Title",
+   "rarity": "Uncommon",
+   "icon": "icons/plot_sale_1.webp",
+   "iconSize": [
+    217,
+    206
+   ]
+  },
+  {
+   "id": "land-plot-title-2",
+   "name": "Land Plot Title",
+   "rarity": "Epic",
+   "icon": "icons/plot_sale_2.webp",
+   "iconSize": [
+    217,
+    206
+   ]
+  },
+  {
+   "id": "land-plot-title-3",
+   "name": "Land Plot Title",
+   "rarity": "Legendary",
+   "icon": "icons/plot_sale_3.webp",
+   "iconSize": [
+    217,
+    206
+   ]
+  },
+  {
+   "id": "large-car-garage",
+   "name": "Large Car Garage",
+   "rarity": "Epic",
+   "icon": "icons/car_garage_2.webp",
+   "iconSize": [
+    231,
+    184
+   ]
+  },
+  {
+   "id": "large-nightstand",
+   "name": "Large Nightstand",
+   "rarity": "Epic",
+   "icon": "icons/storage_6.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "large-rack",
+   "name": "Large Rack",
+   "rarity": "Epic",
+   "icon": "icons/shelving_3.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "large-safe",
+   "name": "Large Safe",
+   "rarity": "Legendary",
+   "icon": "icons/storage_3.webp",
+   "iconSize": [
+    222,
+    212
+   ]
+  },
+  {
+   "id": "large-security-cabinet",
+   "name": "Large Security Cabinet",
+   "rarity": "Legendary",
+   "icon": "icons/shelving_6.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "large-trunk-bags",
+   "name": "Large Trunk Bags",
+   "rarity": "Epic",
+   "icon": "icons/car_inventory_2.webp",
+   "iconSize": [
+    163,
+    223
+   ]
+  },
+  {
+   "id": "laser-rangefinder",
+   "name": "Laser Rangefinder",
+   "rarity": "Uncommon",
+   "icon": "icons/equipment_1.webp",
+   "iconSize": [
+    118,
+    122
+   ]
+  },
+  {
+   "id": "lbr-44-mk1",
+   "name": "LBR-44 Mk1",
+   "rarity": "Epic",
+   "icon": "icons/lbr44_m1.webp",
+   "iconSize": [
+    222,
+    115
+   ]
+  },
+  {
+   "id": "lbr-44-mk2",
+   "name": "LBR-44 Mk2",
+   "rarity": "Epic",
+   "icon": "icons/lbr44_m2.webp",
+   "iconSize": [
+    256,
+    92
+   ]
+  },
+  {
+   "id": "lerrou-lighter",
+   "name": "Lerrou Lighter",
+   "rarity": "Uncommon",
+   "icon": "icons/lighter_2.webp",
+   "iconSize": [
+    78,
+    124
+   ]
+  },
+  {
+   "id": "lieutenants-badge",
+   "name": "Lieutenant's Badge",
+   "rarity": "Epic",
+   "icon": "icons/police_badge_2.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "light-body-armor",
+   "name": "Light Body Armor",
+   "rarity": "Common",
+   "icon": "icons/vest1_m1.webp",
+   "iconSize": [
+    157,
+    186
+   ]
+  },
+  {
+   "id": "lm-249-mk2",
+   "name": "LM 249 Mk2",
+   "rarity": "Exotic",
+   "icon": "icons/lmg_m2.webp",
+   "iconSize": [
+    256,
+    96
+   ]
+  },
+  {
+   "id": "lockpick",
+   "name": "Lockpick",
+   "rarity": "Uncommon",
+   "icon": "icons/lockpick_1.webp",
+   "iconSize": [
+    121,
+    124
+   ]
+  },
+  {
+   "id": "locksmith-tools",
+   "name": "Locksmith Tools",
+   "rarity": "Uncommon",
+   "icon": "icons/cargo_workbench_toolbox_1.webp",
+   "iconSize": [
+    224,
+    170
+   ]
+  },
+  {
+   "id": "longhorn-titan",
+   "name": "Longhorn Titan",
+   "rarity": "Epic",
+   "icon": "icons/longhorn_titan.webp",
+   "iconSize": [
+    232,
+    232
+   ]
+  },
+  {
+   "id": "longhorn-van",
+   "name": "Longhorn Van",
+   "rarity": "Uncommon",
+   "icon": "icons/longhorn_van.webp",
+   "iconSize": [
+    232,
+    232
+   ]
+  },
+  {
+   "id": "longhorn-wild",
+   "name": "Longhorn Wild",
+   "rarity": "Legendary",
+   "icon": "icons/longhorn_wild.webp",
+   "iconSize": [
+    232,
+    229
+   ]
+  },
+  {
+   "id": "loose-leaves",
+   "name": "Loose Leaves",
+   "rarity": "Uncommon",
+   "icon": "icons/drugs_2.webp",
+   "iconSize": [
+    124,
+    120
+   ]
+  },
+  {
+   "id": "lost-wallet",
+   "name": "Lost Wallet",
+   "rarity": "Uncommon",
+   "icon": "icons/wallet_1.webp",
+   "iconSize": [
+    124,
+    107
+   ]
+  },
+  {
+   "id": "lucky-shot-cigarettes",
+   "name": "Lucky Shot Cigarettes",
+   "rarity": "Uncommon",
+   "icon": "icons/cigar_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "lux-condoms",
+   "name": "LUX Condoms",
+   "rarity": "Epic",
+   "icon": "icons/condoms_4.webp",
+   "iconSize": [
+    124,
+    119
+   ]
+  },
+  {
+   "id": "maffi-earrings",
+   "name": "MAFFI Earrings",
+   "rarity": "Uncommon",
+   "icon": "icons/earrings_4.webp",
+   "iconSize": [
+    112,
+    109
+   ]
+  },
+  {
+   "id": "maffi-necklace",
+   "name": "MAFFI Necklace",
+   "rarity": "Epic",
+   "icon": "icons/necklace_3.webp",
+   "iconSize": [
+    124,
+    106
+   ]
+  },
+  {
+   "id": "maffi-ring",
+   "name": "MAFFI Ring",
+   "rarity": "Epic",
+   "icon": "icons/ring_5.webp",
+   "iconSize": [
+    79,
+    89
+   ]
+  },
+  {
+   "id": "mansion",
+   "name": "Mansion",
+   "rarity": "Legendary",
+   "icon": "icons/home_3.webp",
+   "iconSize": [
+    226,
+    213
+   ]
+  },
+  {
+   "id": "mask-comic-book",
+   "name": "MASK Comic Book",
+   "rarity": "Legendary",
+   "icon": "icons/comics_5.webp",
+   "iconSize": [
+    198,
+    124
+   ]
+  },
+  {
+   "id": "master-key",
+   "name": "Master Key",
+   "rarity": "Epic",
+   "icon": "icons/storage_lockpick_1.webp",
+   "iconSize": [
+    102,
+    124
+   ]
+  },
+  {
+   "id": "maxwell-rivers-card",
+   "name": "Maxwell Rivers Card",
+   "rarity": "Uncommon",
+   "icon": "icons/baseball_card_3.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "mc-10-mk1",
+   "name": "MC-10 Mk1",
+   "rarity": "Uncommon",
+   "icon": "icons/mc10_m1.webp",
+   "iconSize": [
+    256,
+    135
+   ]
+  },
+  {
+   "id": "mc-10-mk2",
+   "name": "MC-10 Mk2",
+   "rarity": "Uncommon",
+   "icon": "icons/mc10_m2.webp",
+   "iconSize": [
+    256,
+    146
+   ]
+  },
+  {
+   "id": "mc-10-mk3",
+   "name": "MC-10 Mk3",
+   "rarity": "Uncommon",
+   "icon": "icons/mc10_m3.webp",
+   "iconSize": [
+    256,
+    118
+   ]
+  },
+  {
+   "id": "medications",
+   "name": "Medications",
+   "rarity": "Common",
+   "icon": "icons/pharma_pack_1.webp",
+   "iconSize": [
+    109,
+    124
+   ]
+  },
+  {
+   "id": "medicinal-ampule",
+   "name": "Medicinal Ampule",
+   "rarity": "Epic",
+   "icon": "icons/vial_6.webp",
+   "iconSize": [
+    123,
+    124
+   ]
+  },
+  {
+   "id": "medium-body-armor",
+   "name": "Medium Body Armor",
+   "rarity": "Uncommon",
+   "icon": "icons/vest2_m1.webp",
+   "iconSize": [
+    158,
+    212
+   ]
+  },
+  {
+   "id": "medium-nightstand",
+   "name": "Medium Nightstand",
+   "rarity": "Uncommon",
+   "icon": "icons/storage_5.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "medium-rack",
+   "name": "Medium Rack",
+   "rarity": "Uncommon",
+   "icon": "icons/shelving_2.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "medium-safe",
+   "name": "Medium Safe",
+   "rarity": "Epic",
+   "icon": "icons/storage_2.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "medium-security-cabinet",
+   "name": "Medium Security Cabinet",
+   "rarity": "Epic",
+   "icon": "icons/shelving_5.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "mekassi-earrings",
+   "name": "MEKASSI Earrings",
+   "rarity": "Epic",
+   "icon": "icons/earrings_6.webp",
+   "iconSize": [
+    103,
+    79
+   ]
+  },
+  {
+   "id": "mesh-fence",
+   "name": "Mesh Fence",
+   "rarity": "Uncommon",
+   "icon": "icons/wall_2.webp",
+   "iconSize": [
+    232,
+    202
+   ]
+  },
+  {
+   "id": "metal-fence",
+   "name": "Metal Fence",
+   "rarity": "Epic",
+   "icon": "icons/wall_3.webp",
+   "iconSize": [
+    232,
+    202
+   ]
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "rarity": "Exotic",
+   "icon": "icons/pharma_tools_2.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "mini-drill",
+   "name": "Mini Drill",
+   "rarity": "Epic",
+   "icon": "icons/mini_drill_1.webp",
+   "iconSize": [
+    194,
+    172
+   ]
+  },
+  {
+   "id": "modern-compass",
+   "name": "Modern Compass",
+   "rarity": "Uncommon",
+   "icon": "icons/weapon_trinket_4.webp",
+   "iconSize": [
+    121,
+    128
+   ]
+  },
+  {
+   "id": "modern-tactical-binoculars",
+   "name": "Modern Tactical Binoculars",
+   "rarity": "Legendary",
+   "icon": "icons/equipment_7.webp",
+   "iconSize": [
+    124,
+    116
+   ]
+  },
+  {
+   "id": "monolith-magazine",
+   "name": "MONOLITH Magazine",
+   "rarity": "Epic",
+   "icon": "icons/journal_3.webp",
+   "iconSize": [
+    216,
+    124
+   ]
+  },
+  {
+   "id": "ms-mic-headphones",
+   "name": "MS MIC Headphones",
+   "rarity": "Uncommon",
+   "icon": "icons/headphones_2.webp",
+   "iconSize": [
+    187,
+    120
+   ]
+  },
+  {
+   "id": "msr-pro-laptop",
+   "name": "MSR PRO Laptop",
+   "rarity": "Exotic",
+   "icon": "icons/laptop_5.webp",
+   "iconSize": [
+    232,
+    109
+   ]
+  },
+  {
+   "id": "mystic-card-chronicles-deck",
+   "name": "Mystic Card Chronicles Deck",
+   "rarity": "Epic",
+   "icon": "icons/poker_cards_2.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "nightfall-collectible-knife",
+   "name": "Nightfall Collectible Knife",
+   "rarity": "Legendary",
+   "icon": "icons/blade_5.webp",
+   "iconSize": [
+    232,
+    101
+   ]
+  },
+  {
+   "id": "nurdan-watch",
+   "name": "NURDAN Watch",
+   "rarity": "Epic",
+   "icon": "icons/watch_4.webp",
+   "iconSize": [
+    124,
+    109
+   ]
+  },
+  {
+   "id": "old-huba-cigars",
+   "name": "Old Huba Cigars",
+   "rarity": "Epic",
+   "icon": "icons/cigar_2.webp",
+   "iconSize": [
+    148,
+    124
+   ]
+  },
+  {
+   "id": "old-pocket-bottle",
+   "name": "Old Pocket Bottle",
+   "rarity": "Epic",
+   "icon": "icons/alcohol_10.webp",
+   "iconSize": [
+    109,
+    232
+   ]
+  },
+  {
+   "id": "omega-bottle",
+   "name": "Omega Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_9.webp",
+   "iconSize": [
+    118,
+    216
+   ]
+  },
+  {
+   "id": "omega-headphones",
+   "name": "OMEGA Headphones",
+   "rarity": "Epic",
+   "icon": "icons/headphones_4.webp",
+   "iconSize": [
+    175,
+    124
+   ]
+  },
+  {
+   "id": "opaline-magazine",
+   "name": "OPALINE Magazine",
+   "rarity": "Legendary",
+   "icon": "icons/journal_5.webp",
+   "iconSize": [
+    216,
+    124
+   ]
+  },
+  {
+   "id": "ophthalmoscope",
+   "name": "Ophthalmoscope",
+   "rarity": "Uncommon",
+   "icon": "icons/pharma_tools_6.webp",
+   "iconSize": [
+    104,
+    116
+   ]
+  },
+  {
+   "id": "ordr-12-mk1",
+   "name": "ORDR-12 Mk1",
+   "rarity": "Epic",
+   "icon": "icons/ordr12_m1.webp",
+   "iconSize": [
+    256,
+    63
+   ]
+  },
+  {
+   "id": "ordr-12-mk2",
+   "name": "ORDR-12 Mk2",
+   "rarity": "Epic",
+   "icon": "icons/ordr12_m2.webp",
+   "iconSize": [
+    256,
+    81
+   ]
+  },
+  {
+   "id": "ordr-12-mk3",
+   "name": "ORDR-12 Mk3",
+   "rarity": "Epic",
+   "icon": "icons/ordr12_m3.webp",
+   "iconSize": [
+    256,
+    69
+   ]
+  },
+  {
+   "id": "p-verse-smartphone",
+   "name": "P-Verse Smartphone",
+   "rarity": "Epic",
+   "icon": "icons/phone_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "painkillers-1",
+   "name": "Painkillers",
+   "rarity": "Uncommon",
+   "icon": "icons/painkiller_1.webp",
+   "iconSize": [
+    69,
+    124
+   ]
+  },
+  {
+   "id": "painkillers-2",
+   "name": "Painkillers",
+   "rarity": "Epic",
+   "icon": "icons/painkiller_2.webp",
+   "iconSize": [
+    69,
+    124
+   ]
+  },
+  {
+   "id": "painting-picture-fake-1",
+   "name": "Painting",
+   "rarity": "Common",
+   "icon": "icons/picture_fake_1.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "painting-picture-tube-1",
+   "name": "Painting",
+   "rarity": "Uncommon",
+   "icon": "icons/picture_tube_1.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "painting-2",
+   "name": "Painting",
+   "rarity": "Epic",
+   "icon": "icons/picture_tube_2.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "painting-3",
+   "name": "Painting",
+   "rarity": "Legendary",
+   "icon": "icons/picture_tube_3.webp",
+   "iconSize": [
+    124,
+    232
+   ]
+  },
+  {
+   "id": "pardin-watch",
+   "name": "PARDIN Watch",
+   "rarity": "Uncommon",
+   "icon": "icons/watch_3.webp",
+   "iconSize": [
+    124,
+    113
+   ]
+  },
+  {
+   "id": "pd-station-laptop",
+   "name": "PD STATION Laptop",
+   "rarity": "Legendary",
+   "icon": "icons/laptop_4.webp",
+   "iconSize": [
+    232,
+    121
+   ]
+  },
+  {
+   "id": "pdw90-mk1",
+   "name": "PDW90 Mk1",
+   "rarity": "Epic",
+   "icon": "icons/pdw90_m1.webp",
+   "iconSize": [
+    256,
+    118
+   ]
+  },
+  {
+   "id": "pdw90-mk2",
+   "name": "PDW90 Mk2",
+   "rarity": "Epic",
+   "icon": "icons/pdw90_m2.webp",
+   "iconSize": [
+    256,
+    133
+   ]
+  },
+  {
+   "id": "pdw90-mk3",
+   "name": "PDW90 Mk3",
+   "rarity": "Epic",
+   "icon": "icons/pdw90_m3.webp",
+   "iconSize": [
+    256,
+    123
+   ]
+  },
+  {
+   "id": "pegiuet-watch",
+   "name": "PEGIUET Watch",
+   "rarity": "Uncommon",
+   "icon": "icons/watch_1.webp",
+   "iconSize": [
+    124,
+    109
+   ]
+  },
+  {
+   "id": "penarai-necklace",
+   "name": "PENARAI Necklace",
+   "rarity": "Legendary",
+   "icon": "icons/necklace_6.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "penarai-watch",
+   "name": "PENARAI Watch",
+   "rarity": "Epic",
+   "icon": "icons/watch_6.webp",
+   "iconSize": [
+    121,
+    105
+   ]
+  },
+  {
+   "id": "pistol-ammo",
+   "name": "Pistol Ammo",
+   "rarity": "Common",
+   "icon": "icons/pistol_ammo_1.webp",
+   "iconSize": [
+    65,
+    71
+   ]
+  },
+  {
+   "id": "pit-bull-bobblehead",
+   "name": "Pit Bull Bobblehead",
+   "rarity": "Legendary",
+   "icon": "icons/car_trinket_5.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "plasma-cargo-cutter",
+   "name": "Plasma Cargo Cutter",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_workbench_plasma_cutter_1.webp",
+   "iconSize": [
+    190,
+    186
+   ]
+  },
+  {
+   "id": "platinum-disc",
+   "name": "Platinum Disc",
+   "rarity": "Legendary",
+   "icon": "icons/vinyl_1.webp",
+   "iconSize": [
+    197,
+    124
+   ]
+  },
+  {
+   "id": "playgirl-condoms",
+   "name": "Playgirl Condoms",
+   "rarity": "Legendary",
+   "icon": "icons/condoms_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "plush-car-charm",
+   "name": "Plush Car Charm",
+   "rarity": "Exotic",
+   "icon": "icons/car_trinket_6.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "poker-chips-1",
+   "name": "Poker Chips",
+   "rarity": "Common",
+   "icon": "icons/roulette_chip_1.webp",
+   "iconSize": [
+    122,
+    98
+   ]
+  },
+  {
+   "id": "poker-chips-5",
+   "name": "Poker Chips",
+   "rarity": "Uncommon",
+   "icon": "icons/roulette_chip_5.webp",
+   "iconSize": [
+    122,
+    98
+   ]
+  },
+  {
+   "id": "poker-chips-25",
+   "name": "Poker Chips",
+   "rarity": "Epic",
+   "icon": "icons/roulette_chip_25.webp",
+   "iconSize": [
+    122,
+    98
+   ]
+  },
+  {
+   "id": "poker-chips-50",
+   "name": "Poker Chips",
+   "rarity": "Legendary",
+   "icon": "icons/roulette_chip_50.webp",
+   "iconSize": [
+    122,
+    98
+   ]
+  },
+  {
+   "id": "poker-chips-100",
+   "name": "Poker Chips",
+   "rarity": "Exotic",
+   "icon": "icons/roulette_chip_100.webp",
+   "iconSize": [
+    122,
+    98
+   ]
+  },
+  {
+   "id": "poker-powerplay-deck",
+   "name": "Poker Powerplay Deck",
+   "rarity": "Uncommon",
+   "icon": "icons/poker_cards_1.webp",
+   "iconSize": [
+    124,
+    118
+   ]
+  },
+  {
+   "id": "polex-watch",
+   "name": "POLEX Watch",
+   "rarity": "Legendary",
+   "icon": "icons/watch_5.webp",
+   "iconSize": [
+    124,
+    110
+   ]
+  },
+  {
+   "id": "police-radio-police-radio-1",
+   "name": "Police Radio",
+   "rarity": "Epic",
+   "icon": "icons/police_radio_1.webp",
+   "iconSize": [
+    122,
+    124
+   ]
+  },
+  {
+   "id": "police-radio-car-police-radio-1",
+   "name": "Police Radio",
+   "rarity": "Legendary",
+   "icon": "icons/car_police_radio_1.webp",
+   "iconSize": [
+    229,
+    106
+   ]
+  },
+  {
+   "id": "portable-ew-system",
+   "name": "Portable EW System",
+   "rarity": "Exotic",
+   "icon": "icons/equipment_12.webp",
+   "iconSize": [
+    153,
+    124
+   ]
+  },
+  {
+   "id": "powder",
+   "name": "Powder",
+   "rarity": "Epic",
+   "icon": "icons/drugs_1.webp",
+   "iconSize": [
+    124,
+    104
+   ]
+  },
+  {
+   "id": "powerful-flashlight",
+   "name": "Powerful Flashlight",
+   "rarity": "Epic",
+   "icon": "icons/equipment_5.webp",
+   "iconSize": [
+    170,
+    124
+   ]
+  },
+  {
+   "id": "premium-car-compressor",
+   "name": "Premium Car Compressor",
+   "rarity": "Legendary",
+   "icon": "icons/car_parts_8.webp",
+   "iconSize": [
+    220,
+    128
+   ]
+  },
+  {
+   "id": "premium-car-stereo",
+   "name": "Premium Car Stereo",
+   "rarity": "Legendary",
+   "icon": "icons/car_device_6.webp",
+   "iconSize": [
+    231,
+    122
+   ]
+  },
+  {
+   "id": "premium-dashcam",
+   "name": "Premium Dashcam",
+   "rarity": "Legendary",
+   "icon": "icons/car_device_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "premium-multitool",
+   "name": "Premium Multitool",
+   "rarity": "Epic",
+   "icon": "icons/equipment_10.webp",
+   "iconSize": [
+    128,
+    127
+   ]
+  },
+  {
+   "id": "pride-ring",
+   "name": "PRIDE Ring",
+   "rarity": "Legendary",
+   "icon": "icons/ring_6.webp",
+   "iconSize": [
+    82,
+    94
+   ]
+  },
+  {
+   "id": "professional-gun-cleaning-kit",
+   "name": "Professional Gun Cleaning Kit",
+   "rarity": "Epic",
+   "icon": "icons/weapon_cleaning_2.webp",
+   "iconSize": [
+    155,
+    128
+   ]
+  },
+  {
+   "id": "professional-gun-grease",
+   "name": "Professional Gun Grease",
+   "rarity": "Epic",
+   "icon": "icons/gun_grease_2.webp",
+   "iconSize": [
+    66,
+    124
+   ]
+  },
+  {
+   "id": "quality-refrigerant",
+   "name": "Quality Refrigerant",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_charge_workbench_upgrade_refrigerant_1.webp",
+   "iconSize": [
+    193,
+    220
+   ]
+  },
+  {
+   "id": "racer-keychain",
+   "name": "Racer Keychain",
+   "rarity": "Epic",
+   "icon": "icons/car_trinket_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "racing-rotor",
+   "name": "Racing Rotor",
+   "rarity": "Epic",
+   "icon": "icons/car_suspension_2.webp",
+   "iconSize": [
+    216,
+    226
+   ]
+  },
+  {
+   "id": "rc-5-56-mk1",
+   "name": "RC 5.56 Mk1",
+   "rarity": "Epic",
+   "icon": "icons/rc556_m1.webp",
+   "iconSize": [
+    256,
+    95
+   ]
+  },
+  {
+   "id": "rc-5-56-mk2",
+   "name": "RC 5.56 Mk2",
+   "rarity": "Epic",
+   "icon": "icons/rc556_m2.webp",
+   "iconSize": [
+    256,
+    109
+   ]
+  },
+  {
+   "id": "rc-5-56-mk3",
+   "name": "RC 5.56 Mk3",
+   "rarity": "Epic",
+   "icon": "icons/rc556_m3.webp",
+   "iconSize": [
+    256,
+    118
+   ]
+  },
+  {
+   "id": "redolive-lighter",
+   "name": "RedOlive Lighter",
+   "rarity": "Epic",
+   "icon": "icons/lighter_3.webp",
+   "iconSize": [
+    97,
+    124
+   ]
+  },
+  {
+   "id": "refier-necklace",
+   "name": "REFIER Necklace",
+   "rarity": "Epic",
+   "icon": "icons/necklace_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "refined-gunpowder-kit",
+   "name": "Refined Gunpowder Kit",
+   "rarity": "Legendary",
+   "icon": "icons/gunpowder_3.webp",
+   "iconSize": [
+    125,
+    124
+   ]
+  },
+  {
+   "id": "reinforced-carabiner",
+   "name": "Reinforced Carabiner",
+   "rarity": "Epic",
+   "icon": "icons/equip_carbine_3.webp",
+   "iconSize": [
+    124,
+    128
+   ]
+  },
+  {
+   "id": "reinforced-cargo-rack",
+   "name": "Reinforced Cargo Rack",
+   "rarity": "Legendary",
+   "icon": "icons/car_cargo_2.webp",
+   "iconSize": [
+    232,
+    222
+   ]
+  },
+  {
+   "id": "reinforced-steering-rack",
+   "name": "Reinforced Steering Rack",
+   "rarity": "Legendary",
+   "icon": "icons/car_steering_rack_2.webp",
+   "iconSize": [
+    70,
+    228
+   ]
+  },
+  {
+   "id": "rg-7700-graphics-card",
+   "name": "RG 7700 Graphics Card",
+   "rarity": "Epic",
+   "icon": "icons/graphics_card_2.webp",
+   "iconSize": [
+    228,
+    124
+   ]
+  },
+  {
+   "id": "romanov-r8",
+   "name": "Romanov R8",
+   "rarity": "Exotic",
+   "icon": "icons/romanov_r8.webp",
+   "iconSize": [
+    255,
+    244
+   ]
+  },
+  {
+   "id": "room-key-10",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_10.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "room-key-11",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_11.webp",
+   "iconSize": [
+    124,
+    116
+   ]
+  },
+  {
+   "id": "room-key-7",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_7.webp",
+   "iconSize": [
+    124,
+    116
+   ]
+  },
+  {
+   "id": "room-key-4",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_4.webp",
+   "iconSize": [
+    123,
+    116
+   ]
+  },
+  {
+   "id": "room-key-2",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_2.webp",
+   "iconSize": [
+    119,
+    112
+   ]
+  },
+  {
+   "id": "room-key-3",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_3.webp",
+   "iconSize": [
+    119,
+    120
+   ]
+  },
+  {
+   "id": "room-key-1",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_1.webp",
+   "iconSize": [
+    102,
+    106
+   ]
+  },
+  {
+   "id": "room-key-12",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_12.webp",
+   "iconSize": [
+    124,
+    116
+   ]
+  },
+  {
+   "id": "room-key-5",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_5.webp",
+   "iconSize": [
+    124,
+    119
+   ]
+  },
+  {
+   "id": "room-key-8",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_8.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "room-key-9",
+   "name": "Room Key",
+   "rarity": "Epic",
+   "icon": "icons/room_key_9.webp",
+   "iconSize": [
+    124,
+    114
+   ]
+  },
+  {
+   "id": "room-key-6",
+   "name": "Room Key",
+   "rarity": "Legendary",
+   "icon": "icons/room_key_6.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "room-key-13",
+   "name": "Room Key",
+   "rarity": "Legendary",
+   "icon": "icons/room_key_13.webp",
+   "iconSize": [
+    123,
+    121
+   ]
+  },
+  {
+   "id": "rosefield-bottle",
+   "name": "Rosefield Bottle",
+   "rarity": "Epic",
+   "icon": "icons/alcohol_11.webp",
+   "iconSize": [
+    88,
+    232
+   ]
+  },
+  {
+   "id": "royal-e",
+   "name": "Royal E",
+   "rarity": "Epic",
+   "icon": "icons/royal_e.webp",
+   "iconSize": [
+    232,
+    230
+   ]
+  },
+  {
+   "id": "royal-j",
+   "name": "Royal J",
+   "rarity": "Legendary",
+   "icon": "icons/royal_j.webp",
+   "iconSize": [
+    232,
+    230
+   ]
+  },
+  {
+   "id": "royal-motors-emblem",
+   "name": "Royal Motors Emblem",
+   "rarity": "Legendary",
+   "icon": "icons/car_parts_1.webp",
+   "iconSize": [
+    117,
+    102
+   ]
+  },
+  {
+   "id": "ruby-in-case",
+   "name": "Ruby in Case",
+   "rarity": "Legendary",
+   "icon": "icons/gemstone_3.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-11",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_11.webp",
+   "iconSize": [
+    108,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-6",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_6.webp",
+   "iconSize": [
+    111,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-4",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_4.webp",
+   "iconSize": [
+    111,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-8",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_8.webp",
+   "iconSize": [
+    113,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-9",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_9.webp",
+   "iconSize": [
+    109,
+    121
+   ]
+  },
+  {
+   "id": "safe-key-14",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_14.webp",
+   "iconSize": [
+    106,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-13",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_13.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-12",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_12.webp",
+   "iconSize": [
+    103,
+    121
+   ]
+  },
+  {
+   "id": "safe-key-7",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_7.webp",
+   "iconSize": [
+    114,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-10",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_10.webp",
+   "iconSize": [
+    110,
+    123
+   ]
+  },
+  {
+   "id": "safe-key-5",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_5.webp",
+   "iconSize": [
+    108,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-2",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_2.webp",
+   "iconSize": [
+    107,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-1",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_1.webp",
+   "iconSize": [
+    110,
+    124
+   ]
+  },
+  {
+   "id": "safe-key-3",
+   "name": "Safe Key",
+   "rarity": "Uncommon",
+   "icon": "icons/safe_key_3.webp",
+   "iconSize": [
+    104,
+    121
+   ]
+  },
+  {
+   "id": "sergeants-badge",
+   "name": "Sergeant's Badge",
+   "rarity": "Uncommon",
+   "icon": "icons/police_badge_1.webp",
+   "iconSize": [
+    124,
+    123
+   ]
+  },
+  {
+   "id": "settlement-title-1",
+   "name": "Settlement Title",
+   "rarity": "Uncommon",
+   "icon": "icons/settlement_sale_1.webp",
+   "iconSize": [
+    194,
+    210
+   ]
+  },
+  {
+   "id": "settlement-title-2",
+   "name": "Settlement Title",
+   "rarity": "Epic",
+   "icon": "icons/settlement_sale_2.webp",
+   "iconSize": [
+    194,
+    215
+   ]
+  },
+  {
+   "id": "settlement-title-3",
+   "name": "Settlement Title",
+   "rarity": "Legendary",
+   "icon": "icons/settlement_sale_3.webp",
+   "iconSize": [
+    194,
+    216
+   ]
+  },
+  {
+   "id": "severka-bottle",
+   "name": "Severka Bottle",
+   "rarity": "Uncommon",
+   "icon": "icons/alcohol_8.webp",
+   "iconSize": [
+    90,
+    226
+   ]
+  },
+  {
+   "id": "shade-collectible-knife",
+   "name": "Shade Collectible Knife",
+   "rarity": "Exotic",
+   "icon": "icons/blade_6.webp",
+   "iconSize": [
+    222,
+    124
+   ]
+  },
+  {
+   "id": "shotgun-ammo",
+   "name": "Shotgun Ammo",
+   "rarity": "Common",
+   "icon": "icons/shotgun_ammo_1.webp",
+   "iconSize": [
+    92,
+    104
+   ]
+  },
+  {
+   "id": "skydragon-lighter",
+   "name": "SkyDragon Lighter",
+   "rarity": "Legendary",
+   "icon": "icons/lighter_5.webp",
+   "iconSize": [
+    71,
+    124
+   ]
+  },
+  {
+   "id": "small-house",
+   "name": "Small House",
+   "rarity": "Epic",
+   "icon": "icons/home_2.webp",
+   "iconSize": [
+    225,
+    202
+   ]
+  },
+  {
+   "id": "small-nightstand",
+   "name": "Small Nightstand",
+   "rarity": "Common",
+   "icon": "icons/storage_4.webp",
+   "iconSize": [
+    193,
+    209
+   ]
+  },
+  {
+   "id": "small-rack",
+   "name": "Small Rack",
+   "rarity": "Common",
+   "icon": "icons/shelving_1.webp",
+   "iconSize": [
+    217,
+    219
+   ]
+  },
+  {
+   "id": "small-safe",
+   "name": "Small Safe",
+   "rarity": "Uncommon",
+   "icon": "icons/storage_1.webp",
+   "iconSize": [
+    193,
+    209
+   ]
+  },
+  {
+   "id": "small-security-cabinet",
+   "name": "Small Security Cabinet",
+   "rarity": "Uncommon",
+   "icon": "icons/shelving_4.webp",
+   "iconSize": [
+    203,
+    204
+   ]
+  },
+  {
+   "id": "smg-ammo",
+   "name": "SMG Ammo",
+   "rarity": "Common",
+   "icon": "icons/mp_ammo_1.webp",
+   "iconSize": [
+    108,
+    94
+   ]
+  },
+  {
+   "id": "smoke-grenade",
+   "name": "Smoke Grenade",
+   "rarity": "Epic",
+   "icon": "icons/smoke_grenade_1.webp",
+   "iconSize": [
+    116,
+    124
+   ]
+  },
+  {
+   "id": "snap-snap-lighter",
+   "name": "Snap-Snap Lighter",
+   "rarity": "Uncommon",
+   "icon": "icons/lighter_1.webp",
+   "iconSize": [
+    96,
+    123
+   ]
+  },
+  {
+   "id": "spacious-trunk-bags",
+   "name": "Spacious Trunk Bags",
+   "rarity": "Legendary",
+   "icon": "icons/car_inventory_3.webp",
+   "iconSize": [
+    163,
+    223
+   ]
+  },
+  {
+   "id": "spark-plugs",
+   "name": "Spark Plugs",
+   "rarity": "Uncommon",
+   "icon": "icons/car_parts_6.webp",
+   "iconSize": [
+    128,
+    101
+   ]
+  },
+  {
+   "id": "special-collection",
+   "name": "Special Collection",
+   "rarity": "Epic",
+   "icon": "icons/collection_upgrade_2.webp",
+   "iconSize": [
+    211,
+    124
+   ]
+  },
+  {
+   "id": "sports-bag-2",
+   "name": "Sports Bag",
+   "rarity": "Uncommon",
+   "icon": "icons/backpack_2.webp",
+   "iconSize": [
+    178,
+    153
+   ]
+  },
+  {
+   "id": "sports-bag-3",
+   "name": "Sports Bag",
+   "rarity": "Epic",
+   "icon": "icons/backpack_3.webp",
+   "iconSize": [
+    222,
+    171
+   ]
+  },
+  {
+   "id": "sports-bag-4",
+   "name": "Sports Bag",
+   "rarity": "Legendary",
+   "icon": "icons/backpack_4.webp",
+   "iconSize": [
+    232,
+    163
+   ]
+  },
+  {
+   "id": "sr-reaper-mk1",
+   "name": "SR Reaper Mk1",
+   "rarity": "Legendary",
+   "icon": "icons/srreaper_m1.webp",
+   "iconSize": [
+    256,
+    73
+   ]
+  },
+  {
+   "id": "sr-reaper-mk2",
+   "name": "SR Reaper Mk2",
+   "rarity": "Legendary",
+   "icon": "icons/srreaper_m2.webp",
+   "iconSize": [
+    256,
+    90
+   ]
+  },
+  {
+   "id": "sr-reaper-mk3",
+   "name": "SR Reaper Mk3",
+   "rarity": "Legendary",
+   "icon": "icons/srreaper_m3.webp",
+   "iconSize": [
+    256,
+    107
+   ]
+  },
+  {
+   "id": "standard-gunpowder-kit",
+   "name": "Standard Gunpowder Kit",
+   "rarity": "Epic",
+   "icon": "icons/gunpowder_2.webp",
+   "iconSize": [
+    125,
+    124
+   ]
+  },
+  {
+   "id": "star-h-mk1",
+   "name": "STAR-H Mk1",
+   "rarity": "Epic",
+   "icon": "icons/starh_m1.webp",
+   "iconSize": [
+    256,
+    91
+   ]
+  },
+  {
+   "id": "star-h-mk2",
+   "name": "STAR-H Mk2",
+   "rarity": "Epic",
+   "icon": "icons/starh_m2.webp",
+   "iconSize": [
+    256,
+    101
+   ]
+  },
+  {
+   "id": "star-h-mk3",
+   "name": "STAR-H Mk3",
+   "rarity": "Epic",
+   "icon": "icons/starh_m3.webp",
+   "iconSize": [
+    256,
+    99
+   ]
+  },
+  {
+   "id": "steel-carabiner",
+   "name": "Steel Carabiner",
+   "rarity": "Uncommon",
+   "icon": "icons/equip_carbine_2.webp",
+   "iconSize": [
+    117,
+    125
+   ]
+  },
+  {
+   "id": "steel-plate-1",
+   "name": "Steel Plate",
+   "rarity": "Uncommon",
+   "icon": "icons/armor_plate_1.webp",
+   "iconSize": [
+    115,
+    124
+   ]
+  },
+  {
+   "id": "steel-plate-2",
+   "name": "Steel Plate",
+   "rarity": "Legendary",
+   "icon": "icons/armor_plate_2.webp",
+   "iconSize": [
+    115,
+    124
+   ]
+  },
+  {
+   "id": "steering-rack",
+   "name": "Steering Rack",
+   "rarity": "Epic",
+   "icon": "icons/car_steering_rack_1.webp",
+   "iconSize": [
+    70,
+    228
+   ]
+  },
+  {
+   "id": "steering-wheel",
+   "name": "Steering Wheel",
+   "rarity": "Epic",
+   "icon": "icons/car_parts_5.webp",
+   "iconSize": [
+    124,
+    186
+   ]
+  },
+  {
+   "id": "stone-maiden-statue",
+   "name": "Stone Maiden Statue",
+   "rarity": "Legendary",
+   "icon": "icons/antique_4.webp",
+   "iconSize": [
+    116,
+    232
+   ]
+  },
+  {
+   "id": "streamline-collectible-knife",
+   "name": "Streamline Collectible Knife",
+   "rarity": "Epic",
+   "icon": "icons/blade_3.webp",
+   "iconSize": [
+    215,
+    102
+   ]
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "rarity": "Uncommon",
+   "icon": "icons/drugs_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "sugi-earrings",
+   "name": "SUGI Earrings",
+   "rarity": "Uncommon",
+   "icon": "icons/earrings_3.webp",
+   "iconSize": [
+    118,
+    91
+   ]
+  },
+  {
+   "id": "sugi-ring",
+   "name": "SUGI Ring",
+   "rarity": "Uncommon",
+   "icon": "icons/ring_4.webp",
+   "iconSize": [
+    84,
+    86
+   ]
+  },
+  {
+   "id": "superdryer-hairdryer",
+   "name": "SuperDryer Hairdryer",
+   "rarity": "Epic",
+   "icon": "icons/hairdryer_1.webp",
+   "iconSize": [
+    212,
+    124
+   ]
+  },
+  {
+   "id": "sus-vilo-laptop",
+   "name": "SUS VILO Laptop",
+   "rarity": "Epic",
+   "icon": "icons/laptop_6.webp",
+   "iconSize": [
+    177,
+    124
+   ]
+  },
+  {
+   "id": "synthetic-gun-grease",
+   "name": "Synthetic Gun Grease",
+   "rarity": "Legendary",
+   "icon": "icons/gun_grease_3.webp",
+   "iconSize": [
+    67,
+    124
+   ]
+  },
+  {
+   "id": "tactical-binoculars",
+   "name": "Tactical Binoculars",
+   "rarity": "Epic",
+   "icon": "icons/equipment_8.webp",
+   "iconSize": [
+    124,
+    112
+   ]
+  },
+  {
+   "id": "tactical-carabiner",
+   "name": "Tactical Carabiner",
+   "rarity": "Legendary",
+   "icon": "icons/equip_carbine_4.webp",
+   "iconSize": [
+    128,
+    128
+   ]
+  },
+  {
+   "id": "tactical-gun-cleaning-kit",
+   "name": "Tactical Gun Cleaning Kit",
+   "rarity": "Legendary",
+   "icon": "icons/weapon_cleaning_3.webp",
+   "iconSize": [
+    167,
+    128
+   ]
+  },
+  {
+   "id": "tactical-multitool",
+   "name": "Tactical Multitool",
+   "rarity": "Uncommon",
+   "icon": "icons/equipment_9.webp",
+   "iconSize": [
+    128,
+    126
+   ]
+  },
+  {
+   "id": "tactical-sensor",
+   "name": "Tactical Sensor",
+   "rarity": "Uncommon",
+   "icon": "icons/weapon_trinket_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "tadashi-comic-book",
+   "name": "TADASHI Comic Book",
+   "rarity": "Uncommon",
+   "icon": "icons/comics_2.webp",
+   "iconSize": [
+    195,
+    124
+   ]
+  },
+  {
+   "id": "tag-12k-mk1",
+   "name": "TAG-12K Mk1",
+   "rarity": "Legendary",
+   "icon": "icons/tag12k_m1.webp",
+   "iconSize": [
+    256,
+    83
+   ]
+  },
+  {
+   "id": "tag-12k-mk2",
+   "name": "TAG-12K Mk2",
+   "rarity": "Legendary",
+   "icon": "icons/tag12k_m2.webp",
+   "iconSize": [
+    256,
+    102
+   ]
+  },
+  {
+   "id": "tag-12k-mk3",
+   "name": "TAG-12K Mk3",
+   "rarity": "Legendary",
+   "icon": "icons/tag12k_m3.webp",
+   "iconSize": [
+    256,
+    104
+   ]
+  },
+  {
+   "id": "thermal-imager",
+   "name": "Thermal Imager",
+   "rarity": "Epic",
+   "icon": "icons/equipment_3.webp",
+   "iconSize": [
+    118,
+    124
+   ]
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "rarity": "Uncommon",
+   "icon": "icons/pharma_tools_1.webp",
+   "iconSize": [
+    105,
+    124
+   ]
+  },
+  {
+   "id": "tool-box-cargo_exchange_workbench_additional_slot_upgrade",
+   "name": "Tool Box",
+   "rarity": "Epic",
+   "icon": "icons/cargo_exchange_workbench_additional_slot_upgrade.webp",
+   "iconSize": [
+    213,
+    181
+   ]
+  },
+  {
+   "id": "tool-box-cargo_exchange_workbench_additional_double_slot_upgrade",
+   "name": "Tool Box",
+   "rarity": "Legendary",
+   "icon": "icons/cargo_exchange_workbench_additional_double_slot_upgrade.webp",
+   "iconSize": [
+    213,
+    181
+   ]
+  },
+  {
+   "id": "topaz-in-case",
+   "name": "Topaz in Case",
+   "rarity": "Legendary",
+   "icon": "icons/gemstone_2.webp",
+   "iconSize": [
+    112,
+    124
+   ]
+  },
+  {
+   "id": "trailer",
+   "name": "Trailer",
+   "rarity": "Uncommon",
+   "icon": "icons/home_1.webp",
+   "iconSize": [
+    228,
+    198
+   ]
+  },
+  {
+   "id": "trash",
+   "name": "Trash",
+   "rarity": "Common",
+   "icon": "icons/garbage_1.webp",
+   "iconSize": [
+    232,
+    124
+   ]
+  },
+  {
+   "id": "trent-carver-card",
+   "name": "Trent Carver Card",
+   "rarity": "Epic",
+   "icon": "icons/baseball_card_4.webp",
+   "iconSize": [
+    124,
+    117
+   ]
+  },
+  {
+   "id": "trio-perfume",
+   "name": "TRIO Perfume",
+   "rarity": "Uncommon",
+   "icon": "icons/perfume_3.webp",
+   "iconSize": [
+    81,
+    124
+   ]
+  },
+  {
+   "id": "trunk-bags",
+   "name": "Trunk Bags",
+   "rarity": "Uncommon",
+   "icon": "icons/car_inventory_1.webp",
+   "iconSize": [
+    163,
+    223
+   ]
+  },
+  {
+   "id": "turbo-kit",
+   "name": "Turbo Kit",
+   "rarity": "Epic",
+   "icon": "icons/car_turbocharger_1.webp",
+   "iconSize": [
+    192,
+    108
+   ]
+  },
+  {
+   "id": "tuver-phone",
+   "name": "Tuver Phone",
+   "rarity": "Legendary",
+   "icon": "icons/phone_5.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "unique-collection",
+   "name": "Unique Collection",
+   "rarity": "Legendary",
+   "icon": "icons/collection_upgrade_3.webp",
+   "iconSize": [
+    199,
+    124
+   ]
+  },
+  {
+   "id": "usb-hacking-tool-1",
+   "name": "USB Hacking Tool",
+   "rarity": "Legendary",
+   "icon": "icons/usb_1_cumulative.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "usb-hacking-tool-1-full",
+   "name": "USB Hacking Tool",
+   "rarity": "Legendary",
+   "icon": "icons/usb_1_full.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "utab-laptop",
+   "name": "UTAB Laptop",
+   "rarity": "Uncommon",
+   "icon": "icons/laptop_2.webp",
+   "iconSize": [
+    196,
+    124
+   ]
+  },
+  {
+   "id": "uv-lamp",
+   "name": "UV Lamp",
+   "rarity": "Legendary",
+   "icon": "icons/uv_lamp_3.webp",
+   "iconSize": [
+    232,
+    221
+   ]
+  },
+  {
+   "id": "velvet-dynasty-bottle",
+   "name": "Velvet Dynasty Bottle",
+   "rarity": "Legendary",
+   "icon": "icons/alcohol_14.webp",
+   "iconSize": [
+    98,
+    229
+   ]
+  },
+  {
+   "id": "velvet-riot-magazine",
+   "name": "VELVET RIOT Magazine",
+   "rarity": "Epic",
+   "icon": "icons/journal_4.webp",
+   "iconSize": [
+    217,
+    124
+   ]
+  },
+  {
+   "id": "versatile-pouch-1",
+   "name": "Versatile Pouch",
+   "rarity": "Common",
+   "icon": "icons/belt_1.webp",
+   "iconSize": [
+    85,
+    123
+   ]
+  },
+  {
+   "id": "versatile-pouch-2",
+   "name": "Versatile Pouch",
+   "rarity": "Uncommon",
+   "icon": "icons/belt_2.webp",
+   "iconSize": [
+    110,
+    123
+   ]
+  },
+  {
+   "id": "versatile-pouch-3",
+   "name": "Versatile Pouch",
+   "rarity": "Epic",
+   "icon": "icons/belt_3.webp",
+   "iconSize": [
+    122,
+    124
+   ]
+  },
+  {
+   "id": "versatile-pouch-4",
+   "name": "Versatile Pouch",
+   "rarity": "Legendary",
+   "icon": "icons/belt_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "versia-magazine",
+   "name": "VERSIA Magazine",
+   "rarity": "Uncommon",
+   "icon": "icons/journal_1.webp",
+   "iconSize": [
+    217,
+    124
+   ]
+  },
+  {
+   "id": "vial-with-illegal-drug",
+   "name": "Vial With Illegal Drug",
+   "rarity": "Uncommon",
+   "icon": "icons/vial_7.webp",
+   "iconSize": [
+    121,
+    124
+   ]
+  },
+  {
+   "id": "vial-with-liquid",
+   "name": "Vial With Liquid",
+   "rarity": "Epic",
+   "icon": "icons/vial_2.webp",
+   "iconSize": [
+    121,
+    124
+   ]
+  },
+  {
+   "id": "vial-with-rare-medicine",
+   "name": "Vial With Rare Medicine",
+   "rarity": "Uncommon",
+   "icon": "icons/vial_4.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "vial-with-supplements",
+   "name": "Vial With Supplements",
+   "rarity": "Uncommon",
+   "icon": "icons/vial_1.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "vial-with-vaccine",
+   "name": "Vial With Vaccine",
+   "rarity": "Uncommon",
+   "icon": "icons/vial_3.webp",
+   "iconSize": [
+    123,
+    124
+   ]
+  },
+  {
+   "id": "vitamin-e",
+   "name": "Vitamin E",
+   "rarity": "Uncommon",
+   "icon": "icons/drugs_3.webp",
+   "iconSize": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "vulture-50-mk1",
+   "name": "Vulture 50 Mk1",
+   "rarity": "Legendary",
+   "icon": "icons/vulture50_m1.webp",
+   "iconSize": [
+    203,
+    123
+   ]
+  },
+  {
+   "id": "vulture-50-mk2",
+   "name": "Vulture 50 Mk2",
+   "rarity": "Legendary",
+   "icon": "icons/vulture50_m2.webp",
+   "iconSize": [
+    256,
+    109
+   ]
+  },
+  {
+   "id": "warehouse",
+   "name": "Warehouse",
+   "rarity": "Epic",
+   "icon": "icons/storage_building_1.webp",
+   "iconSize": [
+    230,
+    183
+   ]
+  },
+  {
+   "id": "water-pump",
+   "name": "Water Pump",
+   "rarity": "Epic",
+   "icon": "icons/water_pump_2.webp",
+   "iconSize": [
+    174,
+    175
+   ]
+  },
+  {
+   "id": "weapon-parts",
+   "name": "Weapon Parts",
+   "rarity": "Common",
+   "icon": "icons/weaponparts_box_1.webp",
+   "iconSize": [
+    124,
+    123
+   ]
+  },
+  {
+   "id": "wish-ring",
+   "name": "WISH Ring",
+   "rarity": "Exotic",
+   "icon": "icons/ring_7.webp",
+   "iconSize": [
+    77,
+    88
+   ]
+  },
+  {
+   "id": "wooden-figure",
+   "name": "Wooden Figure",
+   "rarity": "Uncommon",
+   "icon": "icons/antique_3.webp",
+   "iconSize": [
+    122,
+    217
+   ]
+  },
+  {
+   "id": "wooden-totem",
+   "name": "Wooden Totem",
+   "rarity": "Uncommon",
+   "icon": "icons/antique_5.webp",
+   "iconSize": [
+    109,
+    231
+   ]
+  },
+  {
+   "id": "workshop",
+   "name": "Workshop",
+   "rarity": "Epic",
+   "icon": "icons/workshop_building_1.webp",
+   "iconSize": [
+    232,
+    199
+   ]
+  },
+  {
+   "id": "x-station-console",
+   "name": "X-STATION Console",
+   "rarity": "Uncommon",
+   "icon": "icons/console_2.webp",
+   "iconSize": [
+    120,
+    202
+   ]
+  },
+  {
+   "id": "x-station-vr-console",
+   "name": "X-STATION VR Console",
+   "rarity": "Legendary",
+   "icon": "icons/console_5.webp",
+   "iconSize": [
+    177,
+    124
+   ]
+  },
+  {
+   "id": "yacht-key",
+   "name": "Yacht Key",
+   "rarity": "Exotic",
+   "icon": "icons/yacht_key_1.webp",
+   "iconSize": [
+    256,
+    237
+   ]
+  },
+  {
+   "id": "zipit-condoms",
+   "name": "Zipit Condoms",
+   "rarity": "Epic",
+   "icon": "icons/condoms_3.webp",
+   "iconSize": [
+    124,
+    119
+   ]
+  },
+  {
+   "id": "ztx-console",
+   "name": "ZTX Console",
+   "rarity": "Epic",
+   "icon": "icons/console_3.webp",
+   "iconSize": [
+    124,
+    211
+   ]
+  }
+ ]
+}

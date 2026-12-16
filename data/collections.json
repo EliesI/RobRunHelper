@@ -1,0 +1,742 @@
+{
+ "retrievedAt": "2026-11-30",
+ "source": "https://metaforge.app/rob-run/collections",
+ "collections": [
+  {
+   "id": 1,
+   "items": [
+    {
+     "id": "nightfall-collectible-knife",
+     "qty": 1
+    },
+    {
+     "id": "skydragon-lighter",
+     "qty": 1
+    },
+    {
+     "id": "duchee-perfume",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 68830,
+   "crateValue": 500000,
+   "gain": 431170
+  },
+  {
+   "id": 2,
+   "items": [
+    {
+     "id": "high-precision-stove",
+     "qty": 1
+    },
+    {
+     "id": "jokers-choice-deck",
+     "qty": 1
+    },
+    {
+     "id": "refined-gunpowder-kit",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 75460,
+   "crateValue": 500000,
+   "gain": 424540
+  },
+  {
+   "id": 3,
+   "items": [
+    {
+     "id": "mask-comic-book",
+     "qty": 1
+    },
+    {
+     "id": "penarai-necklace",
+     "qty": 1
+    },
+    {
+     "id": "royal-motors-emblem",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 77390,
+   "crateValue": 500000,
+   "gain": 422610
+  },
+  {
+   "id": 4,
+   "items": [
+    {
+     "id": "premium-car-compressor",
+     "qty": 1
+    },
+    {
+     "id": "tuver-phone",
+     "qty": 1
+    },
+    {
+     "id": "modern-tactical-binoculars",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 77660,
+   "crateValue": 500000,
+   "gain": 422340
+  },
+  {
+   "id": 5,
+   "items": [
+    {
+     "id": "collectitoy-x-ta",
+     "qty": 1
+    },
+    {
+     "id": "premium-dashcam",
+     "qty": 1
+    },
+    {
+     "id": "eason-mckinley-card",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 77732,
+   "crateValue": 500000,
+   "gain": 422268
+  },
+  {
+   "id": 6,
+   "items": [
+    {
+     "id": "krystal-authority-bottle",
+     "qty": 1
+    },
+    {
+     "id": "polex-watch",
+     "qty": 1
+    },
+    {
+     "id": "playgirl-condoms",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 79762,
+   "crateValue": 500000,
+   "gain": 420238
+  },
+  {
+   "id": 7,
+   "items": [
+    {
+     "id": "beat-head-headphones",
+     "qty": 1
+    },
+    {
+     "id": "tactical-carabiner",
+     "qty": 1
+    },
+    {
+     "id": "drone-controller",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 82806,
+   "crateValue": 500000,
+   "gain": 417194
+  },
+  {
+   "id": 8,
+   "items": [
+    {
+     "id": "pd-station-laptop",
+     "qty": 1
+    },
+    {
+     "id": "pit-bull-bobblehead",
+     "qty": 1
+    },
+    {
+     "id": "pride-ring",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 84592,
+   "crateValue": 500000,
+   "gain": 415408
+  },
+  {
+   "id": 9,
+   "items": [
+    {
+     "id": "dental-loupes",
+     "qty": 1
+    },
+    {
+     "id": "synthetic-gun-grease",
+     "qty": 1
+    },
+    {
+     "id": "collectible-multitool",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 87464,
+   "crateValue": 500000,
+   "gain": 412536
+  },
+  {
+   "id": 10,
+   "items": [
+    {
+     "id": "opaline-magazine",
+     "qty": 1
+    },
+    {
+     "id": "amina-earrings",
+     "qty": 1
+    },
+    {
+     "id": "cosmetic-ampule",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 91282,
+   "crateValue": 500000,
+   "gain": 408718
+  },
+  {
+   "id": 11,
+   "items": [
+    {
+     "id": "deity-statue",
+     "qty": 1
+    },
+    {
+     "id": "car-perfume",
+     "qty": 1
+    },
+    {
+     "id": "racer-keychain",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 9060,
+   "crateValue": 150000,
+   "gain": 140940
+  },
+  {
+   "id": 12,
+   "items": [
+    {
+     "id": "professional-gun-cleaning-kit",
+     "qty": 1
+    },
+    {
+     "id": "professional-gun-grease",
+     "qty": 1
+    },
+    {
+     "id": "ballistic-chronograph",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 10104,
+   "crateValue": 150000,
+   "gain": 139896
+  },
+  {
+   "id": 13,
+   "items": [
+    {
+     "id": "digital-soul-comic-book",
+     "qty": 1
+    },
+    {
+     "id": "lacrocas-perfume",
+     "qty": 1
+    },
+    {
+     "id": "zipit-condoms",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 11282,
+   "crateValue": 150000,
+   "gain": 138718
+  },
+  {
+   "id": 14,
+   "items": [
+    {
+     "id": "deity-statue",
+     "qty": 1
+    },
+    {
+     "id": "vial-with-liquid",
+     "qty": 1
+    },
+    {
+     "id": "glucometer",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 11406,
+   "crateValue": 150000,
+   "gain": 138594
+  },
+  {
+   "id": 15,
+   "items": [
+    {
+     "id": "cyber-collectible-knife",
+     "qty": 1
+    },
+    {
+     "id": "standard-gunpowder-kit",
+     "qty": 1
+    },
+    {
+     "id": "reinforced-carabiner",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 13228,
+   "crateValue": 150000,
+   "gain": 136772
+  },
+  {
+   "id": 16,
+   "items": [
+    {
+     "id": "collectitoy-3-figure",
+     "qty": 1
+    },
+    {
+     "id": "old-huba-cigars",
+     "qty": 1
+    },
+    {
+     "id": "mystic-card-chronicles-deck",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 13326,
+   "crateValue": 150000,
+   "gain": 136674
+  },
+  {
+   "id": 17,
+   "items": [
+    {
+     "id": "steering-wheel",
+     "qty": 1
+    },
+    {
+     "id": "dashcam",
+     "qty": 1
+    },
+    {
+     "id": "hubrid-laptop",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 15316,
+   "crateValue": 150000,
+   "gain": 134684
+  },
+  {
+   "id": 18,
+   "items": [
+    {
+     "id": "eclipse-bottle",
+     "qty": 1
+    },
+    {
+     "id": "penarai-watch",
+     "qty": 1
+    },
+    {
+     "id": "refier-necklace",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 15528,
+   "crateValue": 150000,
+   "gain": 134472
+  },
+  {
+   "id": 19,
+   "items": [
+    {
+     "id": "ztx-console",
+     "qty": 1
+    },
+    {
+     "id": "ds-max-headphones",
+     "qty": 1
+    },
+    {
+     "id": "maffi-ring",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 17974,
+   "crateValue": 150000,
+   "gain": 132026
+  },
+  {
+   "id": 20,
+   "items": [
+    {
+     "id": "old-pocket-bottle",
+     "qty": 4
+    },
+    {
+     "id": "premium-multitool",
+     "qty": 1
+    },
+    {
+     "id": "redolive-lighter",
+     "qty": 2
+    }
+   ],
+   "itemsSellFor": 27632,
+   "crateValue": 150000,
+   "gain": 122368
+  },
+  {
+   "id": 21,
+   "items": [
+    {
+     "id": "vial-with-supplements",
+     "qty": 1
+    },
+    {
+     "id": "vial-with-vaccine",
+     "qty": 1
+    },
+    {
+     "id": "ophthalmoscope",
+     "qty": 1
+    },
+    {
+     "id": "medications",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1126,
+   "crateValue": 50000,
+   "gain": 48874
+  },
+  {
+   "id": 22,
+   "items": [
+    {
+     "id": "thermometer",
+     "qty": 1
+    },
+    {
+     "id": "vial-with-illegal-drug",
+     "qty": 1
+    },
+    {
+     "id": "burex-condoms",
+     "qty": 1
+    },
+    {
+     "id": "medications",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1230,
+   "crateValue": 50000,
+   "gain": 48770
+  },
+  {
+   "id": 23,
+   "items": [
+    {
+     "id": "electronics",
+     "qty": 10
+    },
+    {
+     "id": "air-p-laptop",
+     "qty": 1
+    },
+    {
+     "id": "g-flow-smartphone",
+     "qty": 1
+    },
+    {
+     "id": "airheads-headphones",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 1266,
+   "crateValue": 50000,
+   "gain": 48734
+  },
+  {
+   "id": 24,
+   "items": [
+    {
+     "id": "spark-plugs",
+     "qty": 1
+    },
+    {
+     "id": "car-headlight",
+     "qty": 1
+    },
+    {
+     "id": "dw-04",
+     "qty": 1
+    },
+    {
+     "id": "car-parts",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1356,
+   "crateValue": 50000,
+   "gain": 48644
+  },
+  {
+   "id": 25,
+   "items": [
+    {
+     "id": "cheap-car-stereo",
+     "qty": 1
+    },
+    {
+     "id": "affordable-dashcam",
+     "qty": 1
+    },
+    {
+     "id": "hanging-dice",
+     "qty": 1
+    },
+    {
+     "id": "car-parts",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1380,
+   "crateValue": 50000,
+   "gain": 48620
+  },
+  {
+   "id": 26,
+   "items": [
+    {
+     "id": "black-pirate-bottle",
+     "qty": 1
+    },
+    {
+     "id": "severka-bottle",
+     "qty": 1
+    },
+    {
+     "id": "happy-forester-bottle",
+     "qty": 1
+    },
+    {
+     "id": "alcohol",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1440,
+   "crateValue": 50000,
+   "gain": 48560
+  },
+  {
+   "id": 27,
+   "items": [
+    {
+     "id": "fine-wine-bottle",
+     "qty": 1
+    },
+    {
+     "id": "diamond-breeze-bottle",
+     "qty": 1
+    },
+    {
+     "id": "omega-bottle",
+     "qty": 1
+    },
+    {
+     "id": "alcohol",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1458,
+   "crateValue": 50000,
+   "gain": 48542
+  },
+  {
+   "id": 28,
+   "items": [
+    {
+     "id": "carabiner-set",
+     "qty": 10
+    },
+    {
+     "id": "camping-stove",
+     "qty": 1
+    },
+    {
+     "id": "snap-snap-lighter",
+     "qty": 1
+    },
+    {
+     "id": "steel-carabiner",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 1494,
+   "crateValue": 50000,
+   "gain": 48506
+  },
+  {
+   "id": 29,
+   "items": [
+    {
+     "id": "electronics",
+     "qty": 10
+    },
+    {
+     "id": "key-ten-do-console",
+     "qty": 1
+    },
+    {
+     "id": "ms-mic-headphones",
+     "qty": 1
+    },
+    {
+     "id": "d-max-smartphone",
+     "qty": 1
+    }
+   ],
+   "itemsSellFor": 1506,
+   "crateValue": 50000,
+   "gain": 48494
+  },
+  {
+   "id": 30,
+   "items": [
+    {
+     "id": "gun-cleaning-kit",
+     "qty": 1
+    },
+    {
+     "id": "gun-grease",
+     "qty": 1
+    },
+    {
+     "id": "basic-gunpowder-kit",
+     "qty": 1
+    },
+    {
+     "id": "weapon-parts",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1570,
+   "crateValue": 50000,
+   "gain": 48430
+  },
+  {
+   "id": 31,
+   "items": [
+    {
+     "id": "gyroscope",
+     "qty": 1
+    },
+    {
+     "id": "modern-compass",
+     "qty": 1
+    },
+    {
+     "id": "imperial-collectible-knife",
+     "qty": 1
+    },
+    {
+     "id": "weapon-parts",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 1840,
+   "crateValue": 50000,
+   "gain": 48160
+  },
+  {
+   "id": 32,
+   "items": [
+    {
+     "id": "field-ration",
+     "qty": 1
+    },
+    {
+     "id": "laser-rangefinder",
+     "qty": 1
+    },
+    {
+     "id": "binoculars",
+     "qty": 1
+    },
+    {
+     "id": "carabiner-set",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 2116,
+   "crateValue": 50000,
+   "gain": 47884
+  },
+  {
+   "id": 33,
+   "items": [
+    {
+     "id": "sugi-earrings",
+     "qty": 1
+    },
+    {
+     "id": "pegiuet-watch",
+     "qty": 1
+    },
+    {
+     "id": "chipardi-necklace",
+     "qty": 1
+    },
+    {
+     "id": "costume-jewelry",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 2548,
+   "crateValue": 50000,
+   "gain": 47452
+  },
+  {
+   "id": 34,
+   "items": [
+    {
+     "id": "maffi-earrings",
+     "qty": 1
+    },
+    {
+     "id": "alon-gia-ring",
+     "qty": 1
+    },
+    {
+     "id": "alon-gia-necklace",
+     "qty": 1
+    },
+    {
+     "id": "costume-jewelry",
+     "qty": 10
+    }
+   ],
+   "itemsSellFor": 2578,
+   "crateValue": 50000,
+   "gain": 47422
+  }
+ ]
+}

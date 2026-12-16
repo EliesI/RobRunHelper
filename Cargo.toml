@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/rr-app", "crates/rr-core", "crates/rr-vision", "crates/rr-win"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+# Tests en profil dev : la vision (et le décodage des images) compilée optimisée, sinon la parité du
+# matcher prend ~4 min au lieu de quelques secondes ; les tests eux-mêmes restent en debug.
+[profile.dev.package.rr-vision]
+opt-level = 2
+
+[profile.dev.package."*"]
+opt-level = 2

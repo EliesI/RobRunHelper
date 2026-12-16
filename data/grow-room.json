@@ -1,0 +1,73 @@
+{
+  "game": "ROB RUN",
+  "build": "Early Access PC, launch build 2026-11-04",
+  "retrievedAt": "2026-11-26",
+  "sources": [
+    "https://metaforge.app/rob-run/rob-run-grow-room-guide-bushes-harvest-prices-and-upgrades",
+    "https://wikily.gg/rob-run/weed-farm-calculator",
+    "https://timesaver.gg/blog/rob-run-grow-room-guide"
+  ],
+  "notes": [
+    "Durées de pousse non officielles (calculateur communautaire), à vérifier en jeu.",
+    "Prix Fence au niveau criminel 1 ; plus élevés avec la notoriété.",
+    "Prix de recherche pouvant varier selon le serveur.",
+    "Wipe des serveurs tous les 7 jours (base et cash remis à zéro)."
+  ],
+  "growRoom": {
+    "tableSlots": 6,
+    "researchPrice": 150000,
+    "buyPrice": 100000,
+    "tier": 1,
+    "baseDefense": 5,
+    "fuseSlots": 9
+  },
+  "growTable": {
+    "bushSlots": 6,
+    "researchPrice": 30000,
+    "buyPrice": 40000,
+    "tier": 1
+  },
+  "harvest": {
+    "packagesPerBush": { "min": 2, "max": 4 },
+    "settlementBonusPackages": { "min": 1, "max": 2, "note": "chance, selon les bâtiments de la colonie" },
+    "harvestSecondsPerBush": 5,
+    "regrowsAutomatically": true
+  },
+  "bushes": [
+    {
+      "rarity": "uncommon",
+      "nickname": "green",
+      "packagePriceFence": 4000,
+      "growingBushToSmuggler": 20000,
+      "matureBushToSmuggler": 30000
+    },
+    {
+      "rarity": "epic",
+      "packagePriceFence": 6000,
+      "growingBushToSmuggler": 30000,
+      "matureBushToSmuggler": 45000
+    },
+    {
+      "rarity": "legendary",
+      "packagePriceFence": 8000,
+      "growingBushToSmuggler": 40000,
+      "matureBushToSmuggler": 60000
+    }
+  ],
+  "upgrades": [
+    { "id": "fan", "name": "Fan", "growthSpeedPct": 12, "researchPrice": 100000, "buyPrice": 25000, "tier": 1 },
+    { "id": "waterPump", "name": "Water Pump", "growthSpeedPct": 14, "researchPrice": 200000, "buyPrice": 70000, "tier": 2 },
+    { "id": "uvLamp", "name": "UV Lamp", "growthSpeedPct": 24, "researchPrice": 500000, "buyPrice": 250000, "tier": 3 }
+  ],
+  "growthPointsPerCycle": 100,
+  "cycleSeconds": {
+    "none": 3600,
+    "fan": 3168,
+    "waterPump": 3096,
+    "uvLamp": 2736,
+    "fan+waterPump": 2664,
+    "fan+uvLamp": 2304,
+    "waterPump+uvLamp": 2232,
+    "fan+waterPump+uvLamp": 1800
+  }
+}

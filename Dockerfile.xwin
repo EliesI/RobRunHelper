@@ -1,0 +1,15 @@
+# Compilation croisée vers x86_64-pc-windows-msvc avec cargo-xwin (CRT et SDK Microsoft
+# téléchargés au premier build dans le volume /xwin ; licence acceptée par l'utilisateur).
+FROM rust:1-slim-bookworm
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends clang lld llvm zip \
+ && rm -rf /var/lib/apt/lists/*
+RUN rustup component add clippy rustfmt && rustup target add x86_64-pc-windows-msvc
+# Installé dans l'image (/usr/local/bin), pas dans le volume du registre.
+RUN cargo install --locked --root /usr/local cargo-xwin
+ENV CARGO_HOME=/cargo CARGO_TARGET_DIR=/work/target \
+    XWIN_ACCEPT_LICENSE=1 XWIN_CACHE_DIR=/xwin \
+    PATH=/usr/lib/llvm-14/bin:$PATH
+RUN mkdir -p /cargo/registry /work/target /xwin && chown -R 1000:1000 /cargo /work /xwin
+USER 1000:1000
+WORKDIR /work

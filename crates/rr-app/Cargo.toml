@@ -1,0 +1,33 @@
+[package]
+name = "rr-app"
+edition.workspace = true
+version.workspace = true
+description = "Application ROB RUN Helper : fils, fenêtre principale, démarrage et autotest"
+
+[lib]
+name = "rr_app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "RobRunHelper-rs"
+path = "src/main.rs"
+
+[dependencies]
+rayon = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+crossbeam-channel = "0.5"
+egui = "0.38"
+indexmap = "2"
+rr-core = { path = "../rr-core" }
+rr-vision = { path = "../rr-vision" }
+# parties pures (Grabber, Surface, Painter) utilisées et testées sous Linux ; le reste sous cfg(windows)
+rr-win = { path = "../rr-win" }
+
+# capture embarquée de l'autotest (PNG), icône de la fenêtre (ICO)
+image = { version = "0.25", default-features = false, features = ["ico", "png"] }
+
+[target.'cfg(windows)'.dependencies]
+eframe = { version = "0.38", default-features = false, features = ["clipboard", "default_fonts", "glow"] }
+
+[build-dependencies]
+embed-resource = "3"

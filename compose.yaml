@@ -1,0 +1,36 @@
+# Tout passe par Docker : tests sous Linux, exe Windows compilé avec cargo-xwin.
+services:
+  tests:
+    build: .
+    user: "1000:1000"
+    volumes:
+      - .:/work
+      - cargo:/cargo/registry
+    environment:
+      RR_DATA: /work/data
+    command: ["cargo", "test", "--workspace", "-q"]
+  build:
+    build:
+      context: .
+      dockerfile: Dockerfile.xwin
+    image: robrunhelper-xwin:local
+    user: "1000:1000"
+    volumes:
+      - .:/work
+      - cargo:/cargo/registry
+      - xwin:/xwin
+    command: ["cargo", "xwin", "build", "--release", "--target", "x86_64-pc-windows-msvc", "-p", "rr-app"]
+  check-win:
+    build:
+      context: .
+      dockerfile: Dockerfile.xwin
+    image: robrunhelper-xwin:local
+    user: "1000:1000"
+    volumes:
+      - .:/work
+      - cargo:/cargo/registry
+      - xwin:/xwin
+    command: ["cargo", "xwin", "clippy", "--target", "x86_64-pc-windows-msvc", "--workspace", "--all-targets", "--", "-D", "warnings"]
+volumes:
+  cargo:
+  xwin:

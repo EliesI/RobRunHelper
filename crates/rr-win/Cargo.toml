@@ -1,0 +1,32 @@
+[package]
+name = "rr-win"
+edition.workspace = true
+version.workspace = true
+description = "Accès à Windows de ROB RUN Helper : capture d'écran, overlay, premier plan, touches"
+
+[dependencies]
+rr-core = { path = "../rr-core" }
+rr-vision = { path = "../rr-vision" }
+fontdue = "0.9"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Wdk_System_SystemServices",
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_HiDpi",
+    "Win32_UI_WindowsAndMessaging",
+] }

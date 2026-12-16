@@ -1,0 +1,4 @@
+# Exe autonome : CRT MSVC liée statiquement, sans redistribuable Visual C++.
+# /ignore:4099 : la CRT statique cite des PDB Microsoft absents (avertissement sans objet).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/ignore:4099"]
